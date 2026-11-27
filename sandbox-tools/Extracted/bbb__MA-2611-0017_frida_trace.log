@@ -1,0 +1,1249 @@
+Spawning `C:\Users\yashwanth\Documents\folder\MA-2611-0017__bbb.exe`...
+Instrumenting...
+StgIsStorageFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\StgIsStorageFile.js"
+StgOpenStorageEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\StgOpenStorageEx.js"
+WriteClassStm: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\WriteClassStm.js"
+StgCreateDocfile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\StgCreateDocfile.js"
+StgOpenPropStg: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\StgOpenPropStg.js"
+FmtIdToPropStgName: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\FmtIdToPropStgName.js"
+GetHGlobalFromILockBytes: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\GetHGlobalFromILockBytes.js"
+StgCreateStorageEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\StgCreateStorageEx.js"
+StgCreatePropSetStg: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\StgCreatePropSetStg.js"
+StgCreatePropStg: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\StgCreatePropStg.js"
+CreateILockBytesOnHGlobal: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\CreateILockBytesOnHGlobal.js"
+GetConvertStg: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\GetConvertStg.js"
+StgOpenStorageOnILockBytes: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\StgOpenStorageOnILockBytes.js"
+StgCreateDocfileOnILockBytes: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\StgCreateDocfileOnILockBytes.js"
+ReadClassStg: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\ReadClassStg.js"
+StgOpenStorage: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\StgOpenStorage.js"
+ReadClassStm: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\ReadClassStm.js"
+PropStgNameToFmtId: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\PropStgNameToFmtId.js"
+StgIsStorageILockBytes: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\StgIsStorageILockBytes.js"
+WriteClassStg: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\WriteClassStg.js"
+StgSetTimes: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l2_1_1.dll\StgSetTimes.js"
+CoGetCallContext: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoGetCallContext.js"
+CoWaitForMultipleHandles: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoWaitForMultipleHandles.js"
+CoTaskMemRealloc: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoTaskMemRealloc.js"
+CLSIDFromProgID: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CLSIDFromProgID.js"
+CoGetTreatAsClass: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoGetTreatAsClass.js"
+CLSIDFromString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CLSIDFromString.js"
+CoUninitialize: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoUninitialize.js"
+CoCancelCall: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoCancelCall.js"
+CoGetCurrentProcess: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoGetCurrentProcess.js"
+CoEnableCallCancellation: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoEnableCallCancellation.js"
+CoRevertToSelf: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoRevertToSelf.js"
+CoDecrementMTAUsage: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoDecrementMTAUsage.js"
+CoGetCancelObject: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoGetCancelObject.js"
+CoGetMarshalSizeMax: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoGetMarshalSizeMax.js"
+StringFromCLSID: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\StringFromCLSID.js"
+CoCreateFreeThreadedMarshaler: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoCreateFreeThreadedMarshaler.js"
+IIDFromString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\IIDFromString.js"
+CoTaskMemFree: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoTaskMemFree.js"
+CoIsHandlerConnected: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoIsHandlerConnected.js"
+GetHGlobalFromStream: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\GetHGlobalFromStream.js"
+CoSetProxyBlanket: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoSetProxyBlanket.js"
+CoMarshalInterface: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoMarshalInterface.js"
+CoUnmarshalInterface: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoUnmarshalInterface.js"
+CoIncrementMTAUsage: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoIncrementMTAUsage.js"
+CoDisableCallCancellation: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoDisableCallCancellation.js"
+CoImpersonateClient: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoImpersonateClient.js"
+CoGetApartmentType: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoGetApartmentType.js"
+CoTaskMemAlloc: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoTaskMemAlloc.js"
+CoInitializeEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoInitializeEx.js"
+ProgIDFromCLSID: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\ProgIDFromCLSID.js"
+CoDisconnectObject: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoDisconnectObject.js"
+CreateStreamOnHGlobal: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CreateStreamOnHGlobal.js"
+CoGetMalloc: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoGetMalloc.js"
+CoGetClassObject: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoGetClassObject.js"
+StringFromGUID2: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\StringFromGUID2.js"
+CoCreateInstance: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoCreateInstance.js"
+CoReleaseMarshalData: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoReleaseMarshalData.js"
+CoLockObjectExternal: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoLockObjectExternal.js"
+CoCreateInstanceEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_0.dll\CoCreateInstanceEx.js"
+HPALETTE_UserMarshal: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\HPALETTE_UserMarshal.js"
+HWND_UserMarshal64: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\HWND_UserMarshal64.js"
+CLIPFORMAT_UserSize: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\CLIPFORMAT_UserSize.js"
+HWND_UserUnmarshal64: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\HWND_UserUnmarshal64.js"
+HPALETTE_UserFree: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\HPALETTE_UserFree.js"
+HWND_UserFree: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\HWND_UserFree.js"
+HPALETTE_UserSize: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\HPALETTE_UserSize.js"
+HWND_UserSize: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\HWND_UserSize.js"
+HWND_UserMarshal: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\HWND_UserMarshal.js"
+HWND_UserSize64: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\HWND_UserSize64.js"
+HWND_UserFree64: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\HWND_UserFree64.js"
+HWND_UserUnmarshal: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\HWND_UserUnmarshal.js"
+HPALETTE_UserUnmarshal: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\HPALETTE_UserUnmarshal.js"
+CLIPFORMAT_UserFree: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\CLIPFORMAT_UserFree.js"
+CLIPFORMAT_UserUnmarshal: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\CLIPFORMAT_UserUnmarshal.js"
+CLIPFORMAT_UserMarshal: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_marshal_l1_1_0.dll\CLIPFORMAT_UserMarshal.js"
+CreateWindowExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\CreateWindowExW.js"
+SetActiveWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetActiveWindow.js"
+PeekMessageW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\PeekMessageW.js"
+SetDlgItemTextW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetDlgItemTextW.js"
+TranslateMessage: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\TranslateMessage.js"
+PackDDElParam: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\PackDDElParam.js"
+IsWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\IsWindow.js"
+CallWindowProcW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\CallWindowProcW.js"
+GetCursorPos: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetCursorPos.js"
+MoveWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\MoveWindow.js"
+GetWindowDpiAwarenessContext: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetWindowDpiAwarenessContext.js"
+GetWindowTextA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetWindowTextA.js"
+LoadCursorW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\LoadCursorW.js"
+WaitForInputIdle: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\WaitForInputIdle.js"
+SetWindowLongPtrW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetWindowLongPtrW.js"
+GetClipboardFormatNameA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetClipboardFormatNameA.js"
+GetForegroundWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetForegroundWindow.js"
+EnumClipboardFormats: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\EnumClipboardFormats.js"
+PostMessageW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\PostMessageW.js"
+CreateDialogParamW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\CreateDialogParamW.js"
+CountClipboardFormats: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\CountClipboardFormats.js"
+EmptyClipboard: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\EmptyClipboard.js"
+CopyIcon: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\CopyIcon.js"
+UnhookWindowsHookEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\UnhookWindowsHookEx.js"
+GetSubMenu: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetSubMenu.js"
+IsWindowUnicode: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\IsWindowUnicode.js"
+GetClipboardSequenceNumber: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetClipboardSequenceNumber.js"
+CopyAcceleratorTableW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\CopyAcceleratorTableW.js"
+GetClipboardData: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetClipboardData.js"
+SetFocus: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetFocus.js"
+SetCursor: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetCursor.js"
+GetMenuState: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetMenuState.js"
+SetTimer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetTimer.js"
+EnableWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\EnableWindow.js"
+SetClipboardData: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetClipboardData.js"
+GetFocus: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetFocus.js"
+DestroyWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\DestroyWindow.js"
+DispatchMessageA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\DispatchMessageA.js"
+WinHelpW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\WinHelpW.js"
+KillTimer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\KillTimer.js"
+GetMessageA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetMessageA.js"
+SetRectEmpty: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetRectEmpty.js"
+CreateCursor: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\CreateCursor.js"
+GetDialogBaseUnits: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetDialogBaseUnits.js"
+GetClipboardFormatNameW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetClipboardFormatNameW.js"
+IsClipboardFormatAvailable: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\IsClipboardFormatAvailable.js"
+DrawIcon: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\DrawIcon.js"
+GetOpenClipboardWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetOpenClipboardWindow.js"
+GetWindowRect: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetWindowRect.js"
+GetActiveWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetActiveWindow.js"
+SetWindowsHookExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetWindowsHookExW.js"
+GetKeyState: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetKeyState.js"
+IsWindowEnabled: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\IsWindowEnabled.js"
+GetDesktopWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetDesktopWindow.js"
+RegisterClipboardFormatA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\RegisterClipboardFormatA.js"
+MessageBoxW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\MessageBoxW.js"
+GetWindowThreadProcessId: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetWindowThreadProcessId.js"
+SendMessageW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SendMessageW.js"
+GetSysColor: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetSysColor.js"
+SetWindowTextW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetWindowTextW.js"
+FreeDDElParam: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\FreeDDElParam.js"
+InSendMessage: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\InSendMessage.js"
+GetWindowLongPtrW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetWindowLongPtrW.js"
+CallNextHookEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\CallNextHookEx.js"
+ReleaseDC: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\ReleaseDC.js"
+GetDC: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetDC.js"
+DispatchMessageW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\DispatchMessageW.js"
+LoadIconW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\LoadIconW.js"
+UnpackDDElParam: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\UnpackDDElParam.js"
+SetCapture: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetCapture.js"
+GetMessageW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetMessageW.js"
+CloseClipboard: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\CloseClipboard.js"
+GetParent: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetParent.js"
+IsIconic: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\IsIconic.js"
+SystemParametersInfoW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SystemParametersInfoW.js"
+GetDlgItem: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetDlgItem.js"
+DefWindowProcW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\DefWindowProcW.js"
+DestroyIcon: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\DestroyIcon.js"
+WindowFromPoint: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\WindowFromPoint.js"
+GetWindowLongW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetWindowLongW.js"
+SetPropW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetPropW.js"
+DialogBoxParamW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\DialogBoxParamW.js"
+AllowSetForegroundWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\AllowSetForegroundWindow.js"
+CopyImage: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\CopyImage.js"
+MsgWaitForMultipleObjects: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\MsgWaitForMultipleObjects.js"
+RegisterWindowMessageW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\RegisterWindowMessageW.js"
+GetPropW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetPropW.js"
+ReplyMessage: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\ReplyMessage.js"
+CallMsgFilterW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\CallMsgFilterW.js"
+WaitMessage: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\WaitMessage.js"
+SetThreadDpiAwarenessContext: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetThreadDpiAwarenessContext.js"
+ScreenToClient: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\ScreenToClient.js"
+GetMenuItemID: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetMenuItemID.js"
+GetShellWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetShellWindow.js"
+SetForegroundWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetForegroundWindow.js"
+GetWindowWord: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetWindowWord.js"
+GetClientRect: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetClientRect.js"
+GetThreadDpiAwarenessContext: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetThreadDpiAwarenessContext.js"
+GetTopWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetTopWindow.js"
+RegisterClassW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\RegisterClassW.js"
+ReleaseCapture: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\ReleaseCapture.js"
+GetSystemMetrics: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetSystemMetrics.js"
+OpenClipboard: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\OpenClipboard.js"
+RealChildWindowFromPoint: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\RealChildWindowFromPoint.js"
+GetIconInfo: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetIconInfo.js"
+GetCursor: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetCursor.js"
+SetWindowWord: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SetWindowWord.js"
+GetClipboardOwner: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetClipboardOwner.js"
+GetClassNameW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetClassNameW.js"
+ShowWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\ShowWindow.js"
+PostQuitMessage: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\PostQuitMessage.js"
+UnregisterClassW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\UnregisterClassW.js"
+RemovePropW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\RemovePropW.js"
+GetWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\GetWindow.js"
+CreateIcon: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\CreateIcon.js"
+MsgWaitForMultipleObjectsEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\MsgWaitForMultipleObjectsEx.js"
+SendDlgItemMessageW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\USER32.dll\SendDlgItemMessageW.js"
+RtlQueryPackageClaims: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlQueryPackageClaims.js"
+RtlEnterCriticalSection: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlEnterCriticalSection.js"
+NtQuerySystemInformationEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtQuerySystemInformationEx.js"
+RtlFreeHeap: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlFreeHeap.js"
+RtlGetNtSystemRoot: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlGetNtSystemRoot.js"
+WinSqmSetDWORD: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\WinSqmSetDWORD.js"
+EtwEventRegister: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\EtwEventRegister.js"
+NtQueryValueKey: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtQueryValueKey.js"
+EtwEventUnregister: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\EtwEventUnregister.js"
+EtwTraceMessage: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\EtwTraceMessage.js"
+RtlCaptureContext: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlCaptureContext.js"
+EtwRegisterTraceGuidsW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\EtwRegisterTraceGuidsW.js"
+RtlLeaveCriticalSection: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlLeaveCriticalSection.js"
+ZwDeleteKey: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\ZwDeleteKey.js"
+EtwGetTraceEnableFlags: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\EtwGetTraceEnableFlags.js"
+NtSetInformationFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtSetInformationFile.js"
+NtQuerySecurityAttributesToken: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtQuerySecurityAttributesToken.js"
+RtlAnsiStringToUnicodeString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlAnsiStringToUnicodeString.js"
+RtlInitializeCriticalSectionAndSpinCount: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlInitializeCriticalSectionAndSpinCount.js"
+ZwEnumerateKey: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\ZwEnumerateKey.js"
+ZwCreateKey: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\ZwCreateKey.js"
+RtlNtStatusToDosError: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlNtStatusToDosError.js"
+NtQueryWnfStateData: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtQueryWnfStateData.js"
+RtlAllocateHeap: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlAllocateHeap.js"
+RtlLookupFunctionEntry: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlLookupFunctionEntry.js"
+NtQueryInformationProcess: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtQueryInformationProcess.js"
+RtlInitUnicodeString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlInitUnicodeString.js"
+RtlWriteRegistryValue: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlWriteRegistryValue.js"
+NtQuerySystemInformation: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtQuerySystemInformation.js"
+ZwDeleteValueKey: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\ZwDeleteValueKey.js"
+EtwGetTraceEnableLevel: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\EtwGetTraceEnableLevel.js"
+RtlCompareUnicodeString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlCompareUnicodeString.js"
+RtlIsCriticalSectionLockedByThread: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlIsCriticalSectionLockedByThread.js"
+RtlLoadString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlLoadString.js"
+EtwUnregisterTraceGuids: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\EtwUnregisterTraceGuids.js"
+RtlImageNtHeader: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlImageNtHeader.js"
+EtwGetTraceLoggerHandle: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\EtwGetTraceLoggerHandle.js"
+RtlVirtualUnwind: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlVirtualUnwind.js"
+NtOpenKey: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtOpenKey.js"
+NtClose: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtClose.js"
+EtwEventWrite: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\EtwEventWrite.js"
+_wsplitpath_s: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\_wsplitpath_s.js"
+memset: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\memset.js"
+__C_specific_handler: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\__C_specific_handler.js"
+wcscmp: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\wcscmp.js"
+RtlDeleteResource: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlDeleteResource.js"
+RtlAcquireResourceShared: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlAcquireResourceShared.js"
+_wcsnicmp: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\_wcsnicmp.js"
+_wcsicmp: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\_wcsicmp.js"
+wcsncpy_s: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\wcsncpy_s.js"
+RtlDllShutdownInProgress: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlDllShutdownInProgress.js"
+RtlUnhandledExceptionFilter: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlUnhandledExceptionFilter.js"
+memcmp: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\memcmp.js"
+RtlReleaseResource: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlReleaseResource.js"
+NtOpenFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtOpenFile.js"
+_vsnwprintf: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\_vsnwprintf.js"
+NtTerminateProcess: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtTerminateProcess.js"
+wcsncmp: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\wcsncmp.js"
+LdrDisableThreadCalloutsForDll: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\LdrDisableThreadCalloutsForDll.js"
+memcpy: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\memcpy.js"
+__chkstk: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\__chkstk.js"
+RtlInitializeResource: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlInitializeResource.js"
+RtlAcquireResourceExclusive: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\RtlAcquireResourceExclusive.js"
+NtDeviceIoControlFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtDeviceIoControlFile.js"
+SearchPathA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processenvironment_l1_2_0.dll\SearchPathA.js"
+ExpandEnvironmentStringsW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processenvironment_l1_1_0.dll\ExpandEnvironmentStringsW.js"
+SearchPathW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processenvironment_l1_1_0.dll\SearchPathW.js"
+GetCommandLineW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processenvironment_l1_1_0.dll\GetCommandLineW.js"
+DeleteCriticalSection: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\DeleteCriticalSection.js"
+AcquireSRWLockShared: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\AcquireSRWLockShared.js"
+InitializeCriticalSectionEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\InitializeCriticalSectionEx.js"
+WaitForSingleObject: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\WaitForSingleObject.js"
+InitializeCriticalSectionAndSpinCount: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\InitializeCriticalSectionAndSpinCount.js"
+OpenSemaphoreW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\OpenSemaphoreW.js"
+AcquireSRWLockExclusive: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\AcquireSRWLockExclusive.js"
+ResetEvent: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\ResetEvent.js"
+WaitForSingleObjectEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\WaitForSingleObjectEx.js"
+CreateSemaphoreExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\CreateSemaphoreExW.js"
+ReleaseSRWLockExclusive: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\ReleaseSRWLockExclusive.js"
+InitializeCriticalSection: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\InitializeCriticalSection.js"
+SetEvent: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\SetEvent.js"
+ReleaseSRWLockShared: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\ReleaseSRWLockShared.js"
+CreateEventW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\CreateEventW.js"
+CreateEventExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\CreateEventExW.js"
+ReleaseSemaphore: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\ReleaseSemaphore.js"
+ReleaseMutex: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\ReleaseMutex.js"
+CreateMutexExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\CreateMutexExW.js"
+InitializeSRWLock: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\InitializeSRWLock.js"
+TryAcquireSRWLockExclusive: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_1_0.dll\TryAcquireSRWLockExclusive.js"
+PlayEnhMetaFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\PlayEnhMetaFile.js"
+SetTextColor: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetTextColor.js"
+IntersectClipRect: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\IntersectClipRect.js"
+GetTextExtentPointA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetTextExtentPointA.js"
+CreateCompatibleBitmap: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CreateCompatibleBitmap.js"
+GetTextFaceW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetTextFaceW.js"
+BitBlt: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\BitBlt.js"
+GetEnhMetaFileHeader: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetEnhMetaFileHeader.js"
+PlayEnhMetaFileRecord: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\PlayEnhMetaFileRecord.js"
+DeleteObject: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\DeleteObject.js"
+OffsetViewportOrgEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\OffsetViewportOrgEx.js"
+PlayMetaFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\PlayMetaFile.js"
+SetDIBits: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetDIBits.js"
+GetBitmapBits: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetBitmapBits.js"
+SetBitmapDimensionEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetBitmapDimensionEx.js"
+RestoreDC: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\RestoreDC.js"
+GetWinMetaFileBits: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetWinMetaFileBits.js"
+Escape: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\Escape.js"
+GetCurrentObject: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetCurrentObject.js"
+CloseMetaFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CloseMetaFile.js"
+GetDeviceCaps: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetDeviceCaps.js"
+SetEnhMetaFileBits: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetEnhMetaFileBits.js"
+SetWindowExtEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetWindowExtEx.js"
+DeleteMetaFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\DeleteMetaFile.js"
+EnumFontFamiliesExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\EnumFontFamiliesExW.js"
+GetTextMetricsA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetTextMetricsA.js"
+DeleteDC: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\DeleteDC.js"
+PatBlt: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\PatBlt.js"
+GetTextExtentPointW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetTextExtentPointW.js"
+CreateCompatibleDC: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CreateCompatibleDC.js"
+SetBitmapBits: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetBitmapBits.js"
+SetStretchBltMode: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetStretchBltMode.js"
+GetEnhMetaFilePaletteEntries: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetEnhMetaFilePaletteEntries.js"
+GetPaletteEntries: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetPaletteEntries.js"
+DeleteEnhMetaFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\DeleteEnhMetaFile.js"
+CreateDIBitmap: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CreateDIBitmap.js"
+EnumEnhMetaFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\EnumEnhMetaFile.js"
+SetMetaFileBitsEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetMetaFileBitsEx.js"
+GetBitmapDimensionEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetBitmapDimensionEx.js"
+CreateBitmap: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CreateBitmap.js"
+RealizePalette: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\RealizePalette.js"
+StretchDIBits: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\StretchDIBits.js"
+SaveDC: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SaveDC.js"
+CreateEnhMetaFileW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CreateEnhMetaFileW.js"
+SelectPalette: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SelectPalette.js"
+SetBkMode: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetBkMode.js"
+GetTextMetricsW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetTextMetricsW.js"
+CreateHalftonePalette: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CreateHalftonePalette.js"
+CopyMetaFileW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CopyMetaFileW.js"
+SetViewportOrgEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetViewportOrgEx.js"
+CreateMetaFileA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CreateMetaFileA.js"
+GetStockObject: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetStockObject.js"
+CreateFontIndirectW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CreateFontIndirectW.js"
+GetObjectW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetObjectW.js"
+SelectObject: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SelectObject.js"
+GetWindowOrgEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetWindowOrgEx.js"
+CloseEnhMetaFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CloseEnhMetaFile.js"
+SetWinMetaFileBits: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetWinMetaFileBits.js"
+CreateDIBSection: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CreateDIBSection.js"
+GetEnhMetaFileBits: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetEnhMetaFileBits.js"
+SetTextAlign: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetTextAlign.js"
+LPtoDP: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\LPtoDP.js"
+StretchBlt: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\StretchBlt.js"
+GetGraphicsMode: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetGraphicsMode.js"
+SetBkColor: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetBkColor.js"
+GetMetaFileBitsEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetMetaFileBitsEx.js"
+CreatePalette: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CreatePalette.js"
+GetObjectType: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetObjectType.js"
+CreateMetaFileW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CreateMetaFileW.js"
+SetWindowOrgEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetWindowOrgEx.js"
+GetDIBits: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\GetDIBits.js"
+EnumMetaFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\EnumMetaFile.js"
+ExtTextOutA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\ExtTextOutA.js"
+SetMapMode: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetMapMode.js"
+PlayMetaFileRecord: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\PlayMetaFileRecord.js"
+CopyEnhMetaFileW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\CopyEnhMetaFileW.js"
+SetViewportExtEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\GDI32.dll\SetViewportExtEx.js"
+_llseek: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_kernel32_private_l1_1_0.dll\_llseek.js"
+_lwrite: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_kernel32_private_l1_1_0.dll\_lwrite.js"
+_lread: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_kernel32_private_l1_1_0.dll\_lread.js"
+CheckElevationEnabled: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_kernel32_private_l1_1_0.dll\CheckElevationEnabled.js"
+_lclose: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_kernel32_private_l1_1_0.dll\_lclose.js"
+EdpSetSourceIsEnlightenedForClipboard: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpSetSourceIsEnlightenedForClipboard.js"
+EdpGetAppLockerUniqueAppIdentifier: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpGetAppLockerUniqueAppIdentifier.js"
+EdpFreeContext: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpFreeContext.js"
+EdpRequestAccessForContext: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpRequestAccessForContext.js"
+EdpSetEnterpriseIdForClipboard: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpSetEnterpriseIdForClipboard.js"
+EdpGetSourceIsEnlightenedForClipboard: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpGetSourceIsEnlightenedForClipboard.js"
+EdpGetDataInfoFromDataObject: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpGetDataInfoFromDataObject.js"
+EdpGetContextForWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpGetContextForWindow.js"
+EdpGetEnterpriseIdForClipboard: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpGetEnterpriseIdForClipboard.js"
+EdpGetIsManaged: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpGetIsManaged.js"
+EdpGetClipboardAccessDeniedData: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpGetClipboardAccessDeniedData.js"
+EdpIsContextExemptOrEnlightenedAllowed: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpIsContextExemptOrEnlightenedAllowed.js"
+EdpClearClipboardMetaData: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpClearClipboardMetaData.js"
+EdpGetContextForProcess: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpGetContextForProcess.js"
+EdpIsUIPolicyEvaluationEnabledForThread: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpIsUIPolicyEvaluationEnabledForThread.js"
+EdpGetSourceAppIdForClipboard: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpGetSourceAppIdForClipboard.js"
+EdpSetSourceAppIdForClipboard: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_edputil_policy_l1_1_0.dll\EdpSetSourceAppIdForClipboard.js"
+InternalIrotNoteChangeTime: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalIrotNoteChangeTime.js"
+InternalCallFrameExceptionFilter: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalCallFrameExceptionFilter.js"
+InternalCreateIdentityHandler: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalCreateIdentityHandler.js"
+GetFuncDescs: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\GetFuncDescs.js"
+CLSIDFromOle1Class: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\CLSIDFromOle1Class.js"
+InternalSetAptCallCtrlOnTlsIfRequired: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalSetAptCallCtrlOnTlsIfRequired.js"
+SetCleanupFlag: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\SetCleanupFlag.js"
+NdrpFindInterface: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\NdrpFindInterface.js"
+InternalCoRegisterDisconnectCallback: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalCoRegisterDisconnectCallback.js"
+CleanupOleStateInAllTls: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\CleanupOleStateInAllTls.js"
+InternalIsProcessInitialized: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalIsProcessInitialized.js"
+NdrOleDllGetClassObject: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\NdrOleDllGetClassObject.js"
+InternalCreateCAggId: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalCreateCAggId.js"
+InternalSTAInvoke: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalSTAInvoke.js"
+InternalCCGetClassInformationFromKey: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalCCGetClassInformationFromKey.js"
+CleanupTlsOleState: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\CleanupTlsOleState.js"
+InternalIrotIsRunning2: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalIrotIsRunning2.js"
+InternalNotifyDDStartOrStop: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalNotifyDDStartOrStop.js"
+CoInitializeWOW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\CoInitializeWOW.js"
+InternalIrotRegister: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalIrotRegister.js"
+InternalCoUnregisterDisconnectCallback: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalCoUnregisterDisconnectCallback.js"
+InternalCCSetDdeServerWindow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalCCSetDdeServerWindow.js"
+InternalIrotGetTimeOfLastChange2: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalIrotGetTimeOfLastChange2.js"
+CoRegisterMessageFilter: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\CoRegisterMessageFilter.js"
+CoRegisterSurrogateEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\CoRegisterSurrogateEx.js"
+InternalCCGetClassInformationForDde: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalCCGetClassInformationForDde.js"
+InternalIrotRevoke: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalIrotRevoke.js"
+ReleaseFuncDescs: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\ReleaseFuncDescs.js"
+InternalDoATClassCreate: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalDoATClassCreate.js"
+InternalOleModalLoopBlockFn: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalOleModalLoopBlockFn.js"
+ClearCleanupFlag: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\ClearCleanupFlag.js"
+CoUnloadingWOW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\CoUnloadingWOW.js"
+CoGetInstanceFromFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\CoGetInstanceFromFile.js"
+InternalIrotEnumRunning2: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalIrotEnumRunning2.js"
+InternalIsApartmentInitialized: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalIsApartmentInitialized.js"
+InternalTlsAllocData: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\InternalTlsAllocData.js"
+NdrExtStubInitialize: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_0.dll\NdrExtStubInitialize.js"
+TlsSetValue: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\TlsSetValue.js"
+GetCurrentThreadId: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\GetCurrentThreadId.js"
+TlsAlloc: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\TlsAlloc.js"
+GetCurrentProcess: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\GetCurrentProcess.js"
+TlsFree: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\TlsFree.js"
+SetThreadToken: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\SetThreadToken.js"
+OpenProcessToken: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\OpenProcessToken.js"
+OpenThreadToken: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\OpenThreadToken.js"
+GetProcessId: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\GetProcessId.js"
+GetCurrentThread: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\GetCurrentThread.js"
+SetThreadStackGuarantee: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\SetThreadStackGuarantee.js"
+CreateThread: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\CreateThread.js"
+GetCurrentProcessId: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\GetCurrentProcessId.js"
+TerminateProcess: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\TerminateProcess.js"
+CreateProcessW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_0.dll\CreateProcessW.js"
+_o__wcslwr: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__wcslwr.js"
+_o__execute_onexit_table: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__execute_onexit_table.js"
+_o__invalid_parameter_noinfo: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__invalid_parameter_noinfo.js"
+memcmp: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\memcmp.js"
+_o__wtoi: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__wtoi.js"
+_o___stdio_common_vswprintf_s: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o___stdio_common_vswprintf_s.js"
+_o___std_exception_copy: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o___std_exception_copy.js"
+memmove: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\memmove.js"
+_o__resetstkoflw: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__resetstkoflw.js"
+__C_specific_handler: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\__C_specific_handler.js"
+_o_fmod: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o_fmod.js"
+_o__purecall: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__purecall.js"
+_o_wcstol: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o_wcstol.js"
+_o__cexit: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__cexit.js"
+_o_wcstoul: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o_wcstoul.js"
+__CxxFrameHandler4: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\__CxxFrameHandler4.js"
+_CxxThrowException: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_CxxThrowException.js"
+_o_free: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o_free.js"
+_o__seh_filter_dll: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__seh_filter_dll.js"
+_o__wcsicmp: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__wcsicmp.js"
+_o__wcsnicmp: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__wcsnicmp.js"
+_o__register_onexit_function: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__register_onexit_function.js"
+_o_wcsncat_s: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o_wcsncat_s.js"
+_o__configure_narrow_argv: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__configure_narrow_argv.js"
+_o__initialize_narrow_environment: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__initialize_narrow_environment.js"
+wcschr: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\wcschr.js"
+_o___std_type_info_destroy_list: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o___std_type_info_destroy_list.js"
+_o___stdio_common_vswprintf: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o___stdio_common_vswprintf.js"
+_o___stdio_common_vsprintf: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o___stdio_common_vsprintf.js"
+wcsrchr: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\wcsrchr.js"
+_o__errno: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__errno.js"
+_o___std_exception_destroy: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o___std_exception_destroy.js"
+_o_strcpy_s: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o_strcpy_s.js"
+_o_malloc: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o_malloc.js"
+_o_wcsncpy_s: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o_wcsncpy_s.js"
+__std_terminate: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\__std_terminate.js"
+_o__initialize_onexit_table: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__initialize_onexit_table.js"
+_o__crt_atexit: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o__crt_atexit.js"
+_o_wcscpy_s: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_o_wcscpy_s.js"
+_local_unwind: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_private_l1_1_0.dll\_local_unwind.js"
+LoadLibraryExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_0.dll\LoadLibraryExW.js"
+GetModuleFileNameW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_0.dll\GetModuleFileNameW.js"
+GetModuleHandleExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_0.dll\GetModuleHandleExW.js"
+FreeLibrary: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_0.dll\FreeLibrary.js"
+LockResource: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_0.dll\LockResource.js"
+GetModuleHandleW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_0.dll\GetModuleHandleW.js"
+GetProcAddress: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_0.dll\GetProcAddress.js"
+LoadLibraryExA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_0.dll\LoadLibraryExA.js"
+LoadResource: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_0.dll\LoadResource.js"
+LoadStringW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_0.dll\LoadStringW.js"
+GetModuleFileNameA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_0.dll\GetModuleFileNameA.js"
+NdrGetSimpleTypeMemorySize: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrGetSimpleTypeMemorySize.js"
+NdrOutInit: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrOutInit.js"
+RpcAsyncCompleteCall: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\RpcAsyncCompleteCall.js"
+RpcAsyncCancelCall: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\RpcAsyncCancelCall.js"
+NdrpReleaseTypeGenCookie: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrpReleaseTypeGenCookie.js"
+NdrpGetProcFormatString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrpGetProcFormatString.js"
+NdrConvert2: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrConvert2.js"
+NdrpReleaseTypeFormatString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrpReleaseTypeFormatString.js"
+NdrUnmarshallBasetypeInline: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrUnmarshallBasetypeInline.js"
+NdrpVarVtOfTypeDesc: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrpVarVtOfTypeDesc.js"
+NdrGetTypeFlags: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrGetTypeFlags.js"
+RpcBindingSetAuthInfoExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\RpcBindingSetAuthInfoExW.js"
+NdrpGetTypeFormatString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrpGetTypeFormatString.js"
+NdrpMemoryIncrement: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrpMemoryIncrement.js"
+NdrTypeUnmarshall: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrTypeUnmarshall.js"
+NdrpGetTypeGenCookie: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrpGetTypeGenCookie.js"
+IUnknown_AddRef_Proxy: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\IUnknown_AddRef_Proxy.js"
+RpcBindingFromStringBindingW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\RpcBindingFromStringBindingW.js"
+RpcBindingFree: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\RpcBindingFree.js"
+I_RpcExceptionFilter: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\I_RpcExceptionFilter.js"
+NdrOleAllocate: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrOleAllocate.js"
+IUnknown_QueryInterface_Proxy: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\IUnknown_QueryInterface_Proxy.js"
+RpcStringBindingComposeW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\RpcStringBindingComposeW.js"
+RpcStringFreeW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\RpcStringFreeW.js"
+NdrGetSimpleTypeBufferAlignment: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrGetSimpleTypeBufferAlignment.js"
+NdrClientInitializeNew: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrClientInitializeNew.js"
+RpcImpersonateClient: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\RpcImpersonateClient.js"
+NdrTypeMarshall: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrTypeMarshall.js"
+UuidFromStringW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\UuidFromStringW.js"
+RpcAsyncInitializeHandle: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\RpcAsyncInitializeHandle.js"
+NdrGetSimpleTypeBufferSize: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrGetSimpleTypeBufferSize.js"
+NdrOleFree: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrOleFree.js"
+NdrCorrelationInitialize: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrCorrelationInitialize.js"
+NdrTypeSize: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\NdrTypeSize.js"
+IUnknown_Release_Proxy: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\IUnknown_Release_Proxy.js"
+Ndr64AsyncClientCall: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\RPCRT4.dll\Ndr64AsyncClientCall.js"
+RegCreateKeyExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegCreateKeyExW.js"
+RegCloseKey: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegCloseKey.js"
+RegEnumKeyExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegEnumKeyExW.js"
+RegDeleteValueW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegDeleteValueW.js"
+RegFlushKey: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegFlushKey.js"
+RegOpenKeyExA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegOpenKeyExA.js"
+RegDeleteKeyExA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegDeleteKeyExA.js"
+RegLoadMUIStringW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegLoadMUIStringW.js"
+RegOpenKeyExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegOpenKeyExW.js"
+RegSetValueExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegSetValueExW.js"
+RegDeleteKeyExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegDeleteKeyExW.js"
+RegQueryValueExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegQueryValueExW.js"
+RegQueryInfoKeyA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegQueryInfoKeyA.js"
+RegEnumValueW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegEnumValueW.js"
+RegEnumKeyExA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegEnumKeyExA.js"
+RegQueryInfoKeyW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegQueryInfoKeyW.js"
+RegGetValueW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l1_1_0.dll\RegGetValueW.js"
+RoGetActivationFactory: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_l1_1_0.dll\RoGetActivationFactory.js"
+RoActivateInstance: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_l1_1_0.dll\RoActivateInstance.js"
+FileTimeToDosDateTime: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_kernel32_legacy_l1_1_0.dll\FileTimeToDosDateTime.js"
+DosDateTimeToFileTime: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_kernel32_legacy_l1_1_0.dll\DosDateTimeToFileTime.js"
+MulDiv: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_kernel32_legacy_l1_1_0.dll\MulDiv.js"
+CreateThreadpoolTimer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_l1_2_0.dll\CreateThreadpoolTimer.js"
+CloseThreadpoolWait: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_l1_2_0.dll\CloseThreadpoolWait.js"
+CreateThreadpoolWait: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_l1_2_0.dll\CreateThreadpoolWait.js"
+WaitForThreadpoolTimerCallbacks: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_l1_2_0.dll\WaitForThreadpoolTimerCallbacks.js"
+CloseThreadpoolTimer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_l1_2_0.dll\CloseThreadpoolTimer.js"
+SubmitThreadpoolWork: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_l1_2_0.dll\SubmitThreadpoolWork.js"
+WaitForThreadpoolWorkCallbacks: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_l1_2_0.dll\WaitForThreadpoolWorkCallbacks.js"
+CloseThreadpoolWork: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_l1_2_0.dll\CloseThreadpoolWork.js"
+SetThreadpoolTimer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_l1_2_0.dll\SetThreadpoolTimer.js"
+CreateThreadpoolWork: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_l1_2_0.dll\CreateThreadpoolWork.js"
+SetThreadpoolWait: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_l1_2_0.dll\SetThreadpoolWait.js"
+GlobalAddAtomA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_atoms_l1_1_0.dll\GlobalAddAtomA.js"
+GlobalFindAtomA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_atoms_l1_1_0.dll\GlobalFindAtomA.js"
+GlobalAddAtomW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_atoms_l1_1_0.dll\GlobalAddAtomW.js"
+GlobalFindAtomW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_atoms_l1_1_0.dll\GlobalFindAtomW.js"
+GlobalGetAtomNameA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_atoms_l1_1_0.dll\GlobalGetAtomNameA.js"
+GlobalDeleteAtom: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_atoms_l1_1_0.dll\GlobalDeleteAtom.js"
+GlobalGetAtomNameW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_atoms_l1_1_0.dll\GlobalGetAtomNameW.js"
+IsCharAlphaW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_string_l2_1_0.dll\IsCharAlphaW.js"
+CharNextW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_string_l2_1_0.dll\CharNextW.js"
+CharUpperW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_string_l2_1_0.dll\CharUpperW.js"
+IsCharAlphaNumericW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_string_l2_1_0.dll\IsCharAlphaNumericW.js"
+CharPrevW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_string_l2_1_0.dll\CharPrevW.js"
+CreateFileW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\CreateFileW.js"
+FindFirstFileW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\FindFirstFileW.js"
+GetTempFileNameW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\GetTempFileNameW.js"
+ReadFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\ReadFile.js"
+GetDriveTypeW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\GetDriveTypeW.js"
+SetFilePointer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\SetFilePointer.js"
+GetFullPathNameA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\GetFullPathNameA.js"
+GetFileAttributesW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\GetFileAttributesW.js"
+GetShortPathNameW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\GetShortPathNameW.js"
+CreateFileA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\CreateFileA.js"
+GetFullPathNameW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\GetFullPathNameW.js"
+GetFileAttributesExW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\GetFileAttributesExW.js"
+FindClose: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\FindClose.js"
+DeleteFileW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_1_0.dll\DeleteFileW.js"
+memset: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_string_l1_1_0.dll\memset.js"
+strcmp: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_string_l1_1_0.dll\strcmp.js"
+wcscmp: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_string_l1_1_0.dll\wcscmp.js"
+strcspn: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_string_l1_1_0.dll\strcspn.js"
+wcsncmp: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_string_l1_1_0.dll\wcsncmp.js"
+GetSystemInfo: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_sysinfo_l1_1_0.dll\GetSystemInfo.js"
+GetTickCount64: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_sysinfo_l1_1_0.dll\GetTickCount64.js"
+GetTickCount: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_sysinfo_l1_1_0.dll\GetTickCount.js"
+GetVersion: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_sysinfo_l1_1_0.dll\GetVersion.js"
+GetWindowsDirectoryW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_sysinfo_l1_1_0.dll\GetWindowsDirectoryW.js"
+GetSystemTimeAsFileTime: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_sysinfo_l1_1_0.dll\GetSystemTimeAsFileTime.js"
+GetSystemDirectoryW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_sysinfo_l1_1_0.dll\GetSystemDirectoryW.js"
+RoTransformError: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_error_l1_1_0.dll\RoTransformError.js"
+RoOriginateErrorW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_error_l1_1_0.dll\RoOriginateErrorW.js"
+RoOriginateError: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_error_l1_1_0.dll\RoOriginateError.js"
+GetModuleHandleExA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNEL32.dll\GetModuleHandleExA.js"
+VirtualQuery: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNEL32.dll\VirtualQuery.js"
+VirtualAlloc: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNEL32.dll\VirtualAlloc.js"
+RegOpenUserClassesRoot: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNEL32.dll\RegOpenUserClassesRoot.js"
+VirtualProtect: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNEL32.dll\VirtualProtect.js"
+GetTempPath2W: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_file_l1_2_3.dll\GetTempPath2W.js"
+WindowsDeleteString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_string_l1_1_0.dll\WindowsDeleteString.js"
+WindowsDuplicateString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_string_l1_1_0.dll\WindowsDuplicateString.js"
+WindowsCreateString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_string_l1_1_0.dll\WindowsCreateString.js"
+WindowsStringHasEmbeddedNull: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_string_l1_1_0.dll\WindowsStringHasEmbeddedNull.js"
+WindowsCreateStringReference: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_string_l1_1_0.dll\WindowsCreateStringReference.js"
+WindowsDeleteStringBuffer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_string_l1_1_0.dll\WindowsDeleteStringBuffer.js"
+WindowsGetStringRawBuffer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_string_l1_1_0.dll\WindowsGetStringRawBuffer.js"
+WindowsPreallocateStringBuffer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_string_l1_1_0.dll\WindowsPreallocateStringBuffer.js"
+WindowsPromoteStringBuffer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_winrt_string_l1_1_0.dll\WindowsPromoteStringBuffer.js"
+RtlBase64EncodeLBlobToLUnicodeString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ServicingCommon.dll\RtlBase64EncodeLBlobToLUnicodeString.js"
+RtlDecodeBase64LUnicodeStringToLBlob: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ServicingCommon.dll\RtlDecodeBase64LUnicodeStringToLBlob.js"
+DelayLoadFailureHook: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_delayload_l1_1_0.dll\DelayLoadFailureHook.js"
+RevertToSelf: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_security_base_l1_1_0.dll\RevertToSelf.js"
+GetSidSubAuthority: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_security_base_l1_1_0.dll\GetSidSubAuthority.js"
+GetSidSubAuthorityCount: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_security_base_l1_1_0.dll\GetSidSubAuthorityCount.js"
+ImpersonateLoggedOnUser: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_security_base_l1_1_0.dll\ImpersonateLoggedOnUser.js"
+DuplicateToken: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_security_base_l1_1_0.dll\DuplicateToken.js"
+GetTokenInformation: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_security_base_l1_1_0.dll\GetTokenInformation.js"
+CreateWellKnownSid: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_security_base_l1_1_0.dll\CreateWellKnownSid.js"
+PrivilegeCheck: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_security_base_l1_1_0.dll\PrivilegeCheck.js"
+_Mtx_init_in_situ: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\msvcp_win.dll\_Mtx_init_in_situ.js"
+_Mtx_lock: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\msvcp_win.dll\_Mtx_lock.js"
+_Query_perf_counter: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\msvcp_win.dll\_Query_perf_counter.js"
+?_Throw_Cpp_error@std@@YAXH@Z: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\msvcp_win.dll\__Throw_Cpp_error_std__YAXH_Z.js"
+_Mtx_unlock: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\msvcp_win.dll\_Mtx_unlock.js"
+_Query_perf_frequency: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\msvcp_win.dll\_Query_perf_frequency.js"
+_Mtx_destroy_in_situ: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\msvcp_win.dll\_Mtx_destroy_in_situ.js"
+SHCreateShellItemArrayFromDataObject: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\SHELL32.dll\SHCreateShellItemArrayFromDataObject.js"
+ExtractIconW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\SHELL32.dll\ExtractIconW.js"
+SHGetFileInfoW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\SHELL32.dll\SHGetFileInfoW.js"
+ExtractAssociatedIconW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\SHELL32.dll\ExtractAssociatedIconW.js"
+FindActCtxSectionGuid: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_sidebyside_l1_1_0.dll\FindActCtxSectionGuid.js"
+LocalUnlock: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNELBASE.dll\LocalUnlock.js"
+lstrcmpW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNELBASE.dll\lstrcmpW.js"
+lstrlenW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNELBASE.dll\lstrlenW.js"
+lstrcmpiW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNELBASE.dll\lstrcmpiW.js"
+LocalAlloc: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNELBASE.dll\LocalAlloc.js"
+GlobalFree: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNELBASE.dll\GlobalFree.js"
+GlobalAlloc: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNELBASE.dll\GlobalAlloc.js"
+Sleep: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNELBASE.dll\Sleep.js"
+AreFileApisANSI: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNELBASE.dll\AreFileApisANSI.js"
+GetPackageFullName: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNELBASE.dll\GetPackageFullName.js"
+LocalLock: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNELBASE.dll\LocalLock.js"
+GetApplicationUserModelIdFromToken: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\KERNELBASE.dll\GetApplicationUserModelIdFromToken.js"
+InitOnceExecuteOnce: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_2_0.dll\InitOnceExecuteOnce.js"
+InitOnceComplete: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_2_0.dll\InitOnceComplete.js"
+InitOnceBeginInitialize: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_2_0.dll\InitOnceBeginInitialize.js"
+SetUnhandledExceptionFilter: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_errorhandling_l1_1_0.dll\SetUnhandledExceptionFilter.js"
+GetLastError: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_errorhandling_l1_1_0.dll\GetLastError.js"
+RaiseException: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_errorhandling_l1_1_0.dll\RaiseException.js"
+SetLastError: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_errorhandling_l1_1_0.dll\SetLastError.js"
+UnhandledExceptionFilter: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_errorhandling_l1_1_0.dll\UnhandledExceptionFilter.js"
+QueryPerformanceCounter: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_profile_l1_1_0.dll\QueryPerformanceCounter.js"
+InternalOle1ClassFromCLSID2: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_3_1.dll\InternalOle1ClassFromCLSID2.js"
+CoIsOle1Class: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_3_1.dll\CoIsOle1Class.js"
+InternalRegOpenClassKey: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_3_1.dll\InternalRegOpenClassKey.js"
+WNetGetUniversalNameW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\MPR.dll\WNetGetUniversalNameW.js"
+WNetGetConnectionW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\MPR.dll\WNetGetConnectionW.js"
+InterlockedPopEntrySList: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_interlocked_l1_1_0.dll\InterlockedPopEntrySList.js"
+InitializeSListHead: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_interlocked_l1_1_0.dll\InitializeSListHead.js"
+InterlockedPushEntrySList: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_interlocked_l1_1_0.dll\InterlockedPushEntrySList.js"
+GetProcessHeap: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_heap_l1_1_0.dll\GetProcessHeap.js"
+HeapDestroy: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_heap_l1_1_0.dll\HeapDestroy.js"
+HeapCreate: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_heap_l1_1_0.dll\HeapCreate.js"
+CharUpperA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_stringansi_l1_1_0.dll\CharUpperA.js"
+CharPrevA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_stringansi_l1_1_0.dll\CharPrevA.js"
+CharLowerA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_stringansi_l1_1_0.dll\CharLowerA.js"
+CharNextA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_stringansi_l1_1_0.dll\CharNextA.js"
+ConvertSidToStringSidW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_security_sddl_l1_1_0.dll\ConvertSidToStringSidW.js"
+GetLocaleInfoW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_localization_l1_2_0.dll\GetLocaleInfoW.js"
+IsDBCSLeadByte: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_localization_l1_2_0.dll\IsDBCSLeadByte.js"
+GetSystemDefaultLCID: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_localization_l1_2_0.dll\GetSystemDefaultLCID.js"
+GetUserDefaultLCID: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_localization_l1_2_0.dll\GetUserDefaultLCID.js"
+LCMapStringW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_localization_l1_2_0.dll\LCMapStringW.js"
+FormatMessageW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_localization_l1_2_0.dll\FormatMessageW.js"
+GetThreadLocale: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_localization_l1_2_0.dll\GetThreadLocale.js"
+InternalRegisterWindowPropInterface2: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_2_0.dll\InternalRegisterWindowPropInterface2.js"
+InternalRevokeWindowPropInterface: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_2_0.dll\InternalRevokeWindowPropInterface.js"
+InternalGetWindowPropInterface2: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_2_0.dll\InternalGetWindowPropInterface2.js"
+EdpSetCredServiceInfo: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_feclient_encryptedfile_l1_1_0.dll\EdpSetCredServiceInfo.js"
+GetStringTypeW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_string_l1_1_0.dll\GetStringTypeW.js"
+CompareStringOrdinal: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_string_l1_1_0.dll\CompareStringOrdinal.js"
+WideCharToMultiByte: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_string_l1_1_0.dll\WideCharToMultiByte.js"
+CompareStringW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_string_l1_1_0.dll\CompareStringW.js"
+MultiByteToWideChar: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_string_l1_1_0.dll\MultiByteToWideChar.js"
+PathIsFileSpecW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_shlwapi_legacy_l1_1_0.dll\PathIsFileSpecW.js"
+PathFindFileNameW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_shlwapi_legacy_l1_1_0.dll\PathFindFileNameW.js"
+RegSetValueW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l2_1_0.dll\RegSetValueW.js"
+RegOpenKeyW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l2_1_0.dll\RegOpenKeyW.js"
+RegCreateKeyW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l2_1_0.dll\RegCreateKeyW.js"
+RegQueryValueW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_registry_l2_1_0.dll\RegQueryValueW.js"
+DeleteTimerQueueTimer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_legacy_l1_1_0.dll\DeleteTimerQueueTimer.js"
+CreateTimerQueueTimer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_legacy_l1_1_0.dll\CreateTimerQueueTimer.js"
+UnregisterWaitEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_legacy_l1_1_0.dll\UnregisterWaitEx.js"
+IsDebuggerPresent: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_debug_l1_1_0.dll\IsDebuggerPresent.js"
+OutputDebugStringW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_debug_l1_1_0.dll\OutputDebugStringW.js"
+DebugBreak: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_debug_l1_1_0.dll\DebugBreak.js"
+SxsOleAut32MapReferenceClsidToConfiguredClsid: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win_sxs_oleautomation_l1_1_0.dll\SxsOleAut32MapReferenceClsidToCo_7398d3be.js"
+UnmapViewOfFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_memory_l1_1_0.dll\UnmapViewOfFile.js"
+OpenFileMappingW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_memory_l1_1_0.dll\OpenFileMappingW.js"
+MapViewOfFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_memory_l1_1_0.dll\MapViewOfFile.js"
+CreateFileMappingW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_memory_l1_1_0.dll\CreateFileMappingW.js"
+VirtualProtect: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_memory_l1_1_0.dll\VirtualProtect.js"
+VirtualAlloc: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_memory_l1_1_0.dll\VirtualAlloc.js"
+VirtualQuery: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_memory_l1_1_0.dll\VirtualQuery.js"
+IsProcessorFeaturePresent: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_1.dll\IsProcessorFeaturePresent.js"
+OpenProcess: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_processthreads_l1_1_1.dll\OpenProcess.js"
+GlobalReAlloc: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_heap_obsolete_l1_1_0.dll\GlobalReAlloc.js"
+GlobalUnlock: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_heap_obsolete_l1_1_0.dll\GlobalUnlock.js"
+GlobalHandle: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_heap_obsolete_l1_1_0.dll\GlobalHandle.js"
+GlobalSize: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_heap_obsolete_l1_1_0.dll\GlobalSize.js"
+GlobalLock: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_heap_obsolete_l1_1_0.dll\GlobalLock.js"
+InternalCStdIdentityGetInternalUnk: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_1.dll\InternalCStdIdentityGetInternalUnk.js"
+InternalCAggIdRelease: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_1.dll\InternalCAggIdRelease.js"
+InternalCStdIdentityGetIProxyManager: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_1.dll\InternalCStdIdentityGetIProxyManager.js"
+InternalCAggIdSetHandler: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_1.dll\InternalCAggIdSetHandler.js"
+InternalCStdIdentityUpdateFlags: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_1_1.dll\InternalCStdIdentityUpdateFlags.js"
+EventActivityIdControl: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_eventing_provider_l1_1_0.dll\EventActivityIdControl.js"
+EventWriteTransfer: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_eventing_provider_l1_1_0.dll\EventWriteTransfer.js"
+EventSetInformation: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_eventing_provider_l1_1_0.dll\EventSetInformation.js"
+ApiSetQueryApiSetPresence: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_apiquery_l1_1_0.dll\ApiSetQueryApiSetPresence.js"
+FindResourceW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_1.dll\FindResourceW.js"
+LoadLibraryA: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_libraryloader_l1_2_1.dll\LoadLibraryA.js"
+CheckRemoteDebuggerPresent: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_debug_l1_1_1.dll\CheckRemoteDebuggerPresent.js"
+WtdProcessString: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\wtdccm.dll\WtdProcessString.js"
+IsWow64Process: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_wow64_l1_1_0.dll\IsWow64Process.js"
+Wow64DisableWow64FsRedirection: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_wow64_l1_1_0.dll\Wow64DisableWow64FsRedirection.js"
+Wow64RevertWow64FsRedirection: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_wow64_l1_1_0.dll\Wow64RevertWow64FsRedirection.js"
+QueryFullProcessImageNameW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_psapi_l1_1_0.dll\QueryFullProcessImageNameW.js"
+CoFileTimeNow: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_l1_1_2.dll\CoFileTimeNow.js"
+CloseHandle: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_handle_l1_1_0.dll\CloseHandle.js"
+ObjectStublessClient3: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_midlproxystub_l1_1_0.dll\ObjectStublessClient3.js"
+ObjectStublessClient4: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_midlproxystub_l1_1_0.dll\ObjectStublessClient4.js"
+ObjectStublessClient5: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_midlproxystub_l1_1_0.dll\ObjectStublessClient5.js"
+InternalCanMakeOutCall2: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_3_0.dll\InternalCanMakeOutCall2.js"
+InternalCMLSendReceive2: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_3_0.dll\InternalCMLSendReceive2.js"
+InternalIrotGetObject3: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_com_private_l1_3_0.dll\InternalIrotGetObject3.js"
+_initterm_e: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_runtime_l1_1_0.dll\_initterm_e.js"
+_initterm: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_crt_runtime_l1_1_0.dll\_initterm.js"
+StartServiceW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_service_management_l1_1_0.dll\StartServiceW.js"
+OpenSCManagerW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_service_management_l1_1_0.dll\OpenSCManagerW.js"
+CloseServiceHandle: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_service_management_l1_1_0.dll\CloseServiceHandle.js"
+OpenServiceW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_service_management_l1_1_0.dll\OpenServiceW.js"
+QueryWin32SubsystemHost: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ext_ms_win32_subsystem_query_l1_1_0.dll\QueryWin32SubsystemHost.js"
+CreateSemaphoreW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_synch_l1_2_1.dll\CreateSemaphoreW.js"
+Wow64SetThreadDefaultGuestMachine: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_wow64_l1_1_1.dll\Wow64SetThreadDefaultGuestMachine.js"
+GetSystemWow64DirectoryW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_wow64_l1_1_1.dll\GetSystemWow64DirectoryW.js"
+LocalFree: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_heap_l2_1_0.dll\LocalFree.js"
+QuirkIsEnabled: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_quirks_l1_1_0.dll\QuirkIsEnabled.js"
+BrokerAppSiloShellItemsForApplicationUserModelId: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_shell_shellfolders_l1_1_1.dll\BrokerAppSiloShellItemsForApplic_4f7635f1.js"
+DeregisterEventSource: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_eventlog_legacy_l1_1_0.dll\DeregisterEventSource.js"
+ReportEventW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_eventlog_legacy_l1_1_0.dll\ReportEventW.js"
+RegisterEventSourceW: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_eventlog_legacy_l1_1_0.dll\RegisterEventSourceW.js"
+InstallApplication: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ADVAPI32.dll\InstallApplication.js"
+ResolveDelayLoadedAPI: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_delayload_l1_1_1.dll\ResolveDelayLoadedAPI.js"
+QueryServiceStatus: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_service_winsvc_l1_1_0.dll\QueryServiceStatus.js"
+PsmGetKeyFromToken: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_psm_key_l1_1_0.dll\PsmGetKeyFromToken.js"
+GetHashInterface: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\bcryptPrimitives.dll\GetHashInterface.js"
+GetKeyEncapsulationInterface: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\bcryptPrimitives.dll\GetKeyEncapsulationInterface.js"
+GetAsymmetricEncryptionInterface: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\bcryptPrimitives.dll\GetAsymmetricEncryptionInterface.js"
+GetCipherInterface: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\bcryptPrimitives.dll\GetCipherInterface.js"
+GetRngInterface: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\bcryptPrimitives.dll\GetRngInterface.js"
+MSCryptConvertRsaPrivateBlobToFullRsaBlob: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\bcryptPrimitives.dll\MSCryptConvertRsaPrivateBlobToFullRsaBlob.js"
+GetKeyDerivationInterface: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\bcryptPrimitives.dll\GetKeyDerivationInterface.js"
+GetSignatureInterface: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\bcryptPrimitives.dll\GetSignatureInterface.js"
+GetSecretAgreementInterface: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\bcryptPrimitives.dll\GetSecretAgreementInterface.js"
+GetEnabledXStateFeatures: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_xstate_l2_1_0.dll\GetEnabledXStateFeatures.js"
+RegisterWaitForSingleObjectEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_core_threadpool_private_l1_1_0.dll\RegisterWaitForSingleObjectEx.js"
+I_QueryTagInformation: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\api_ms_win_service_private_l1_1_0.dll\I_QueryTagInformation.js"
+NtCreateUserProcess: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtCreateUserProcess.js"
+NtAllocateVirtualMemory: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtAllocateVirtualMemory.js"
+NtProtectVirtualMemory: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtProtectVirtualMemory.js"
+NtWriteVirtualMemory: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtWriteVirtualMemory.js"
+NtCreateThreadEx: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtCreateThreadEx.js"
+NtCreateFile: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtCreateFile.js"
+NtSetValueKey: Loaded handler at "C:\Users\yashwanth\Documents\frida-selected-capture\__handlers__\ntdll.dll\NtSetValueKey.js"
+Warning: Skipping "WinSqmSetDWORD": unable to intercept function at 00007FFA7F9DAC60; please file a bug
+Warning: Skipping "LockResource": unable to intercept function at 00007FFA7D189F30; please file a bug
+Warning: Skipping "_Mtx_destroy_in_situ": unable to intercept function at 00007FFA7CFF67B0; please file a bug
+Warning: Skipping "DebugBreak": unable to intercept function at 00007FFA7D1A2BC0; please file a bug
+Harmless file and registry API test completed.
+Started tracing 776 functions. Web UI available at http://localhost:49711/
+Tip: Luma, the official Frida app, has frida-trace built in — with a Monaco handler editor and instruction-level tracing you can diff across runs. https://luma.frida.re/
+           /* TID 0x1cc0 */
+ 14228 ms  AcquireSRWLockShared()
+ 14228 ms  ReleaseSRWLockShared()
+ 14228 ms  AcquireSRWLockShared()
+ 14228 ms  RtlAllocateHeap()
+ 14228 ms     | RtlLeaveCriticalSection()
+ 14228 ms  memset()
+ 14228 ms  RtlAllocateHeap()
+ 14230 ms  memcpy()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms  memcpy()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms  memcpy()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms  memcpy()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms  memcpy()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms     | RtlLeaveCriticalSection()
+ 14230 ms  memcpy()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms  memcpy()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms  memcpy()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms  memcpy()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms  memcpy()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms  memcpy()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms     | RtlLeaveCriticalSection()
+ 14230 ms  memcpy()
+ 14230 ms  ReleaseSRWLockShared()
+ 14230 ms  RtlEnterCriticalSection()
+ 14230 ms  RtlLeaveCriticalSection()
+ 14230 ms  RtlEnterCriticalSection()
+ 14230 ms  memset()
+ 14230 ms  NtDeviceIoControlFile()
+ 14230 ms  RtlNtStatusToDosError()
+ 14230 ms  SetLastError()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms     | RtlLeaveCriticalSection()
+ 14230 ms     | memset()
+ 14230 ms  RtlEnterCriticalSection()
+ 14230 ms  RtlLeaveCriticalSection()
+ 14230 ms  RtlEnterCriticalSection()
+ 14230 ms  RtlLeaveCriticalSection()
+ 14230 ms  GetLastError()
+ 14230 ms  RtlAllocateHeap()
+ 14230 ms     | RtlLeaveCriticalSection()
+ 14230 ms     | memset()
+ 14230 ms  RtlEnterCriticalSection()
+ 14230 ms  RtlLeaveCriticalSection()
+ 14230 ms  RtlEnterCriticalSection()
+ 14230 ms  RtlLeaveCriticalSection()
+ 14230 ms  RtlEnterCriticalSection()
+ 14233 ms  RtlLeaveCriticalSection()
+ 14233 ms  RtlEnterCriticalSection()
+ 14233 ms  RtlLeaveCriticalSection()
+ 14233 ms  SetLastError()
+ 14233 ms  RtlLeaveCriticalSection()
+ 14233 ms  RtlEnterCriticalSection()
+ 14233 ms  RtlLeaveCriticalSection()
+ 14233 ms  GetModuleHandleW()
+ 14233 ms  GetModuleFileNameA()
+ 14233 ms     | RtlAllocateHeap()
+ 14233 ms     |    | RtlLeaveCriticalSection()
+ 14233 ms     | memcpy()
+ 14233 ms     | SetLastError()
+ 14233 ms     | RtlFreeHeap()
+ 14233 ms     |    | RtlLeaveCriticalSection()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  RtlEnterCriticalSection()
+ 14233 ms  RtlLeaveCriticalSection()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14233 ms  GetLastError()
+ 14233 ms  SetLastError()
+ 14236 ms  GetLastError()
+ 14236 ms  SetLastError()
+ 14236 ms  GetLastError()
+ 14236 ms  SetLastError()
+ 14236 ms  GetLastError()
+ 14236 ms  SetLastError()
+ 14236 ms  GetLastError()
+ 14236 ms  SetLastError()
+ 14236 ms  GetLastError()
+ 14236 ms  SetLastError()
+ 14236 ms  GetLastError()
+ 14236 ms  SetLastError()
+ 14236 ms  GetLastError()
+ 14236 ms  SetLastError()
+ 14236 ms  GetLastError()
+ 14236 ms  SetLastError()
+ 14236 ms  GetLastError()
+ 14236 ms  SetLastError()
+ 14236 ms  GetLastError()
+ 14236 ms  SetLastError()
+ 14236 ms  GetLastError()
+ 14236 ms  SetLastError()
+ 14236 ms  GetLastError()
+ 14236 ms  SetLastError()
+ 14238 ms  GetLastError()
+ 14238 ms  SetLastError()
+ 14238 ms  GetLastError()
+ 14238 ms  SetLastError()
+ 14240 ms  GetLastError()
+ 14240 ms  SetLastError()
+ 14240 ms  GetLastError()
+ 14240 ms  SetLastError()
+ 14240 ms  GetLastError()
+ 14240 ms  SetLastError()
+ 14240 ms  GetLastError()
+ 14240 ms  SetLastError()
+ 14240 ms  GetLastError()
+ 14242 ms  SetLastError()
+ 14242 ms  GetLastError()
+ 14242 ms  SetLastError()
+ 14242 ms  GetLastError()
+ 14242 ms  SetLastError()
+ 14242 ms  GetLastError()
+ 14242 ms  SetLastError()
+ 14242 ms  GetLastError()
+ 14242 ms  SetLastError()
+ 14242 ms  GetLastError()
+ 14242 ms  SetLastError()
+ 14242 ms  GetLastError()
+ 14242 ms  SetLastError()
+ 14242 ms  GetLastError()
+ 14242 ms  SetLastError()
+ 14242 ms  GetLastError()
+ 14242 ms  SetLastError()
+ 14242 ms  GetLastError()
+ 14242 ms  SetLastError()
+ 14242 ms  GetLastError()
+ 14242 ms  SetLastError()
+ 14242 ms  GetLastError()
+ 14242 ms  SetLastError()
+ 14242 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  RtlAllocateHeap()
+ 14244 ms     | RtlLeaveCriticalSection()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14244 ms  GetLastError()
+ 14244 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  GetLastError()
+ 14247 ms  SetLastError()
+ 14247 ms  RtlAllocateHeap()
+ 14247 ms     | RtlLeaveCriticalSection()
+ 14247 ms  RtlAllocateHeap()
+ 14247 ms     | RtlLeaveCriticalSection()
+ 14247 ms     | memset()
+ 14247 ms  RtlFreeHeap()
+ 14247 ms     | RtlLeaveCriticalSection()
+ 14247 ms  SetUnhandledExceptionFilter()
+ 14247 ms     | memset()
+ 14247 ms     | RtlAllocateHeap()
+ 14247 ms     |    | RtlLeaveCriticalSection()
+ 14247 ms     | AcquireSRWLockExclusive()
+ 14247 ms     | ReleaseSRWLockExclusive()
+ 14247 ms  RtlAllocateHeap()
+ 14247 ms     | RtlLeaveCriticalSection()
+ 14247 ms  RtlAllocateHeap()
+ 14247 ms     | RtlLeaveCriticalSection()
+ 14247 ms  RtlEnterCriticalSection()
+ 14247 ms  RtlLeaveCriticalSection()
+ 14247 ms  RtlEnterCriticalSection()
+ 14247 ms  RtlLeaveCriticalSection()
+ 14247 ms  RtlAllocateHeap()
+ 14247 ms     | RtlLeaveCriticalSection()
+ 14247 ms  RtlEnterCriticalSection()
+ 14247 ms  memcpy()
+ 14247 ms  RtlLeaveCriticalSection()
+ 14249 ms  memset()
+ 14249 ms  RtlFreeHeap()
+ 14249 ms     | RtlLeaveCriticalSection()
+ 14249 ms  CreateFileW()
+ 14249 ms     | memset()
+ 14249 ms     | RtlAllocateHeap()
+ 14249 ms     | memcpy()
+ 14249 ms     | memcpy()
+ 14249 ms     | NtCreateFile()
+ 14251 ms     | SetLastError()
+ 14251 ms     | RtlFreeHeap()
+ 14251 ms  CloseHandle()
+ 14251 ms     | NtClose()
+ 14251 ms  CreateFileW()
+ 14251 ms     | memset()
+ 14251 ms     | RtlAllocateHeap()
+ 14251 ms     | memcpy()
+ 14251 ms     | memcpy()
+ 14251 ms     | NtCreateFile()
+ 14256 ms     | SetLastError()
+ 14256 ms     | RtlFreeHeap()
+ 14256 ms  ReadFile()
+ 14256 ms  CloseHandle()
+ 14256 ms     | NtClose()
+ 14256 ms  DeleteFileW()
+ 14256 ms     | memset()
+ 14256 ms     | RtlAllocateHeap()
+ 14256 ms     | memcpy()
+ 14256 ms     | memcpy()
+ 14256 ms     | NtOpenFile()
+ 14256 ms     | RtlFreeHeap()
+ 14256 ms     | NtSetInformationFile()
+ 14256 ms     | NtClose()
+ 14258 ms  RegCreateKeyExW()
+ 14258 ms     | AcquireSRWLockExclusive()
+ 14258 ms     | ReleaseSRWLockExclusive()
+ 14258 ms     | RtlAllocateHeap()
+ 14258 ms     | memcpy()
+ 14258 ms     | memcpy()
+ 14258 ms     | memcpy()
+ 14258 ms     | memcpy()
+ 14258 ms     | memcpy()
+ 14258 ms     | memcpy()
+ 14258 ms     | memcpy()
+ 14258 ms     | memcpy()
+ 14258 ms     | NtOpenKey()
+ 14258 ms     | RtlFreeHeap()
+ 14258 ms     | RtlNtStatusToDosError()
+ 14258 ms     | RtlAllocateHeap()
+ 14258 ms     | AcquireSRWLockExclusive()
+ 14258 ms     | ReleaseSRWLockExclusive()
+ 14258 ms     | memset()
+ 14258 ms     | ZwCreateKey()
+ 14258 ms     | RtlNtStatusToDosError()
+ 14258 ms     | AcquireSRWLockExclusive()
+ 14258 ms     | ReleaseSRWLockExclusive()
+ 14258 ms  RegSetValueExW()
+ 14258 ms     | NtSetValueKey()
+ 14263 ms     | RtlNtStatusToDosError()
+ 14263 ms  RegQueryValueExW()
+ 14263 ms     | NtQueryValueKey()
+ 14263 ms     | RtlNtStatusToDosError()
+ 14263 ms  RegCloseKey()
+ 14263 ms     | NtClose()
+ 14263 ms  AcquireSRWLockExclusive()
+ 14263 ms  ReleaseSRWLockExclusive()
+ 14263 ms  ApiSetQueryApiSetPresence()
+ 14263 ms  ZwDeleteKey()
+ 14263 ms  NtClose()
+ 14263 ms  RtlNtStatusToDosError()
+ 14263 ms  AcquireSRWLockExclusive()
+ 14263 ms  ReleaseSRWLockExclusive()
+ 14263 ms  RtlEnterCriticalSection()
+ 14263 ms  RtlAllocateHeap()
+ 14263 ms     | NtAllocateVirtualMemory()
+ 14263 ms     | RtlLeaveCriticalSection()
+ 14263 ms     | memset()
+ 14263 ms  RtlLeaveCriticalSection()
+ 14263 ms  GetModuleHandleW()
+ 14263 ms  RtlEnterCriticalSection()
+ 14263 ms  RtlFreeHeap()
+ 14263 ms     | RtlLeaveCriticalSection()
+ 14263 ms  RtlFreeHeap()
+ 14263 ms     | RtlLeaveCriticalSection()
+ 14263 ms  RtlFreeHeap()
+ 14263 ms     | RtlLeaveCriticalSection()
+ 14263 ms  RtlLeaveCriticalSection()
+ 14263 ms  GetModuleHandleExW()
+ 14263 ms     | RtlInitUnicodeString()
+ 14263 ms     | memset()
+ 14263 ms     | memset()
+ 14263 ms     | memset()
+ 14263 ms     | _vsnwprintf()
+ 14263 ms     |    | memset()
+ 14263 ms     | memset()
+ 14263 ms     | RtlEnterCriticalSection()
+ 14263 ms     | memcpy()
+ 14263 ms     | RtlEnterCriticalSection()
+ 14263 ms     | memcpy()
+ 14263 ms     | memset()
+ 14263 ms     | memset()
+ 14263 ms     | memcpy()
+ 14263 ms     | memset()
+ 14263 ms     | memset()
+ 14263 ms     | memset()
+ 14263 ms     | memset()
+ 14263 ms     | _vsnwprintf()
+ 14263 ms     |    | memset()
+ 14263 ms     | memset()
+ 14263 ms     | RtlEnterCriticalSection()
+ 14263 ms     | memcpy()
+ 14263 ms     | RtlEnterCriticalSection()
+ 14263 ms     | memcpy()
+ 14263 ms     | memset()
+ 14263 ms     | memset()
+ 14263 ms     | memset()
+ 14263 ms     | _vsnwprintf()
+ 14263 ms     |    | memset()
+ 14263 ms     | memset()
+ 14263 ms     | RtlEnterCriticalSection()
+ 14263 ms     | memcpy()
+ 14263 ms     | RtlEnterCriticalSection()
+ 14263 ms     | memcpy()
+ 14263 ms     | RtlNtStatusToDosError()
+ 14263 ms     | SetLastError()
+Process terminated

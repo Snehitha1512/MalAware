@@ -1,0 +1,10 @@
+{
+  "description": "Explore behavioral malware analysis with file submission, scan progress, API-call evidence, verdicts, and searchable scan history in a research-focused demo.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

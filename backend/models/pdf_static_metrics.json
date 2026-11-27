@@ -1,0 +1,102 @@
+{
+  "model": "RandomForestClassifier with median SimpleImputer",
+  "sklearn_version": "1.9.1",
+  "label_mapping": {
+    "0": "Benign",
+    "1": "Malicious"
+  },
+  "dataset_rows": 24337,
+  "train_rows": 19469,
+  "test_rows": 4868,
+  "class_counts": {
+    "0": 13235,
+    "1": 11102
+  },
+  "accuracy": 0.990139687756779,
+  "precision": 0.997254004576659,
+  "recall": 0.9810895992796038,
+  "f1": 0.9891057648660917,
+  "roc_auc": 0.999253102617849,
+  "pr_auc": 0.9992419267315292,
+  "confusion_matrix_labels_0_1": [
+    [
+      2641,
+      6
+    ],
+    [
+      42,
+      2179
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9843458814759597,
+      "recall": 0.9977332829618436,
+      "f1-score": 0.9909943714821764,
+      "support": 2647.0
+    },
+    "1": {
+      "precision": 0.997254004576659,
+      "recall": 0.9810895992796038,
+      "f1-score": 0.9891057648660917,
+      "support": 2221.0
+    },
+    "accuracy": 0.990139687756779,
+    "macro avg": {
+      "precision": 0.9907999430263094,
+      "recall": 0.9894114411207238,
+      "f1-score": 0.990050068174134,
+      "support": 4868.0
+    },
+    "weighted avg": {
+      "precision": 0.9902351463499642,
+      "recall": 0.990139687756779,
+      "f1-score": 0.9901327044126768,
+      "support": 4868.0
+    }
+  },
+  "schema": [
+    "pdfsize",
+    "metadata size",
+    "pages",
+    "xref length",
+    "title length",
+    "isEncrypted",
+    "embedded files",
+    "images",
+    "contains_text",
+    "pdf_ver",
+    "obj",
+    "endobj",
+    "stream",
+    "endstream",
+    "trailer",
+    "xref",
+    "startxref",
+    "page_command",
+    "Encrypt",
+    "ObjStm",
+    "JS",
+    "JavaScript",
+    "AA",
+    "OpenAction",
+    "Acroform",
+    "JBIG2Decode",
+    "RichMedia",
+    "Launch",
+    "EmbeddedFile",
+    "XFA",
+    "Colors",
+    "URI",
+    "BaseEncoding",
+    "Encoding",
+    "ProcSet",
+    "Registry",
+    "Resources",
+    "www",
+    "server",
+    "Root",
+    "BitsPerComponent"
+  ],
+  "seed": 42
+}

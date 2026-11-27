@@ -1,0 +1,92 @@
+{
+  "note": "Measured by scripts/verify_models.py on the saved weights in this folder.",
+  "binary": {
+    "accuracy": 0.9106,
+    "n": 682,
+    "benign": {
+      "precision": 0.8804,
+      "recall": 0.9501,
+      "f1": 0.914,
+      "support": 341
+    },
+    "malware": {
+      "precision": 0.9459,
+      "recall": 0.871,
+      "f1": 0.9069,
+      "support": 341
+    }
+  },
+  "family_test": {
+    "accuracy": 0.8366,
+    "n": 3067,
+    "macro_f1": 0.5408,
+    "per_class": {
+      "adware": {
+        "precision": 0.5181,
+        "recall": 0.2774,
+        "f1": 0.3613,
+        "support": 155
+      },
+      "banker": {
+        "precision": 0.961,
+        "recall": 0.9704,
+        "f1": 0.9657,
+        "support": 203
+      },
+      "downloader": {
+        "precision": 0.6237,
+        "recall": 0.6042,
+        "f1": 0.6138,
+        "support": 96
+      },
+      "dropper": {
+        "precision": 0.8889,
+        "recall": 0.2162,
+        "f1": 0.3478,
+        "support": 37
+      },
+      "malware": {
+        "precision": 0.7087,
+        "recall": 0.905,
+        "f1": 0.7949,
+        "support": 242
+      },
+      "other": {
+        "precision": 0.225,
+        "recall": 0.2571,
+        "f1": 0.24,
+        "support": 70
+      },
+      "pua": {
+        "precision": 0.3514,
+        "recall": 0.1529,
+        "f1": 0.2131,
+        "support": 85
+      },
+      "ransomware": {
+        "precision": 0.6,
+        "recall": 0.4167,
+        "f1": 0.4918,
+        "support": 36
+      },
+      "trojan": {
+        "precision": 0.9026,
+        "recall": 0.9394,
+        "f1": 0.9206,
+        "support": 1766
+      },
+      "virus": {
+        "precision": 0.8701,
+        "recall": 0.9306,
+        "f1": 0.8993,
+        "support": 360
+      },
+      "worm": {
+        "precision": 0.3333,
+        "recall": 0.0588,
+        "f1": 0.1,
+        "support": 17
+      }
+    }
+  }
+}
