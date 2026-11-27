@@ -11,7 +11,6 @@ import {
 } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router";
-import PipelineDiagram from "../components/PipelineDiagram";
 import { RollingNumber, TiltCard } from "../components/Motion";
 import { ThreatBadge } from "../components/Status";
 import { rememberVerdict, type Report } from "../data/types";
@@ -279,20 +278,15 @@ export default function Results() {
             : ""}
           {report.mode === "static"
             ? "API functions read from the executable’s import table; the file was not run. "
-            : "API calls exactly as supplied in the uploaded file. "}
+            : report.mode === "dynamic"
+              ? "API calls captured by Frida while the sample ran in the VMware guest. "
+              : "API calls exactly as supplied in the uploaded file. "}
           No raw content is rendered as HTML.
         </p>
       </section>}
 
-      {report.mode === "sequence" && pred && (
+      {(report.mode === "sequence" || report.mode === "dynamic") && pred && (
         <section className="glass pipeline-card">
-          <div className="section-heading">
-            <div>
-              <span>Representation flow</span>
-              <h2>ML pipeline</h2>
-            </div>
-          </div>
-          <PipelineDiagram />
           {pred.malware_probability !== null ? (
             <div className="pred-grid">
               <div>
@@ -311,8 +305,22 @@ export default function Results() {
               </div>
               <div>
                 <span>Unknown API names</span>
-                <strong>{pred.input.unknown_tokens}</strong>
+                <strong>
+                  {pred.input.unknown_tokens} ({(pred.input.unknown_ratio * 100).toFixed(1)}%)
+                </strong>
               </div>
+              <div>
+                <span>Decision band</span>
+                <strong>
+                  {(pred.thresholds.malware_threshold * 100).toFixed(0)}% +/- {(pred.thresholds.inconclusive_band * 100).toFixed(0)}%
+                </strong>
+              </div>
+              {pred.input.unknown_examples.length > 0 && (
+                <div className="pred-family">
+                  <span>Unknown API examples</span>
+                  <strong>{pred.input.unknown_examples.join(", ")}</strong>
+                </div>
+              )}
               {fam && (
                 <div className="pred-family">
                   <span>Predicted malware family</span>
@@ -329,6 +337,7 @@ export default function Results() {
                   {fam.note && <small className="caution">{fam.note}</small>}
                 </div>
               )}
+              {pred.reason && <p className="quiet-note">{pred.reason}</p>}
             </div>
           ) : (
             <p className="quiet-note">{pred.reason}</p>

@@ -6,7 +6,7 @@ import { scanService } from "../services/scanService";
 
 export default function Analyze() {
   const navigate = useNavigate();
-  const [mode, setMode] = useState<UploadMode>("exe");
+  const [mode, setMode] = useState<UploadMode>("dynamic");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [dynamicAvailable, setDynamicAvailable] = useState(false);
@@ -38,8 +38,8 @@ export default function Analyze() {
         </div>
         <h1>Inspect a suspicious file</h1>
         <p>
-          Submit a Windows executable, a PDF document, or a text file listing API calls, and
-          follow the analysis from validation to report.
+          Submit a PDF document or a text file listing API calls, or run an executable in the
+          configured isolated VM, and follow the analysis from validation to report.
         </p>
       </div>
       <section className="glass upload-card">
@@ -63,18 +63,6 @@ export default function Analyze() {
           >
             <FileText size={15} />
             PDF document
-          </button>
-          <button
-            role="tab"
-            aria-selected={mode === "exe"}
-            className={mode === "exe" ? "active" : ""}
-            onClick={() => {
-              setMode("exe");
-              setError(null);
-            }}
-          >
-            <FileBox size={15} />
-            Executable (.exe)
           </button>
           <button
             role="tab"

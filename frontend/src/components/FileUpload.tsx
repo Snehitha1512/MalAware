@@ -2,18 +2,9 @@ import { FileBox, FileText, FileUp, Loader2, RefreshCw, Trash2 } from "lucide-re
 import { useRef, useState } from "react";
 import { MagneticButton } from "./Motion";
 
-export type UploadMode = "exe" | "dynamic" | "api" | "pdf";
+export type UploadMode = "dynamic" | "api" | "pdf";
 
 const CONFIG = {
-  exe: {
-    extensions: [".exe"],
-    cube: ".EXE",
-    heading: "Drop it in.",
-    sub: "We’ll handle it safely in the sandbox.",
-    hint: "Windows executables only · .exe",
-    error: "Only Windows .exe files are supported here.",
-    Icon: FileBox,
-  },
   dynamic: {
     extensions: [".exe"],
     cube: ".EXE",

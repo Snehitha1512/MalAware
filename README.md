@@ -8,7 +8,7 @@ React frontend + FastAPI backend. Two ways to analyse a file:
 | **PDF document (.pdf)** | Signature-checked, parsed with PyMuPDF, and inspected for structure, metadata, active elements and entropy. Content is never executed. A PDF-specific Random Forest is trained from the supplied labeled feature CSV. |
 | **API-call text file** (.txt / .csv / .log) | The ordered API calls are classified by your trained two-stage Transformer (benign vs malware, then malware family). This is real model inference. |
 
-Both go through the same progress page (7 stages, live API-call feed, ~1m 47s total duration), then **redirect automatically to the report page**, which has a **Generate PDF** button.
+Both go through the same progress page (6 stages, live API-call feed, ~1m 36s total duration), then **redirect automatically to the report page**, which has a **Generate PDF** button.
 PDF structural scans skip the behavioral wait stages and show static-inspection stages.
 
 ## Run it (Windows, PowerShell)
@@ -64,10 +64,10 @@ PDF model availability and its evaluation summary are included in `/api/model/in
 * The saved weights come from a slightly different run than the numbers printed in the notebook (91.2% / 81.7%), so the app reports the measured ones (`backend/models/metrics.json`).
 * Weak family classes (F1 < 0.6): adware, dropper, other, pua, ransomware, worm. The report flags these as low-reliability hints.
 * Only the first 100 API calls are used (the training data had 100 columns).
-* A sequence is "Inconclusive" if it has < 10 calls, mostly unknown API names, or malware probability within 0.5 ± 0.10.
+* A sequence is "Inconclusive" only when its malware probability is within 0.5 ± 0.10. Short and unfamiliar traces are still scored; their call count and unknown-token ratio remain visible in the report.
 
 ## Settings (`backend/.env`, all optional)
-`PIPELINE_SECONDS` (107), `STATIC_EXE_VERDICT`, `MAX_UPLOAD_MB`, `MALWARE_THRESHOLD`, `INCONCLUSIVE_BAND`, `MIN_API_CALLS`. See `.env.example`.
+`PIPELINE_SECONDS` (95.5), `STATIC_EXE_VERDICT`, `MAX_UPLOAD_MB`, `MALWARE_THRESHOLD`, `INCONCLUSIVE_BAND`. See `.env.example`.
 
 ## Tests
 ```powershell

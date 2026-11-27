@@ -1,6 +1,6 @@
-"""Background worker that walks a scan through the seven stages of the progress page.
+"""Background worker that walks a scan through the six stages of the progress page.
 
-The whole run takes `PIPELINE_SECONDS` (default 107). Real work (PE parsing, model
+The whole run takes `PIPELINE_SECONDS` (default 95.5). Real work (PE parsing, model
 inference, PDF generation) happens inside the matching stage; each stage is then
 held until its time slot has elapsed so the progress page is readable.
 """
@@ -136,15 +136,16 @@ class Pipeline:
                 tokens, fmt = analysis.parse_api_file(sample.read_bytes())
             self._hold(stage, t0, pdf=is_pdf)
 
-            # 2-3. Preparation / execution slots
-            for stage in (2, 3):
-                t0 = self._enter(scan_id, stage)
-                if is_dynamic and stage == 3:
-                    sequence_path = self._capture_dynamic_sequence(row, sample)
-                self._hold(stage, t0, pdf=is_pdf)
+            # 2. Behavioural execution. Dynamic scans transfer to the guest and
+            # capture Frida output here; other input modes simply retain the shared timeline.
+            stage = 2
+            t0 = self._enter(scan_id, stage)
+            if is_dynamic:
+                sequence_path = self._capture_dynamic_sequence(row, sample)
+            self._hold(stage, t0, pdf=is_pdf)
 
-            # 4. API-call extraction
-            stage = 4
+            # 3. API-call extraction
+            stage = 3
             t0 = self._enter(scan_id, stage)
             if is_exe:
                 calls = [{"api": i["api"], "dll": i["dll"]} for i in pe_info["imports"]]
@@ -160,8 +161,8 @@ class Pipeline:
             )
             self._hold(stage, t0, pdf=is_pdf)
 
-            # 5. Report generation (model inference + JSON + PDF)
-            stage = 5
+            # 4. Report generation (model inference + JSON + PDF)
+            stage = 4
             t0 = self._enter(scan_id, stage)
             report = self._build_report(row, calls, pe_info if is_exe or is_dynamic else None,
                                         None if is_exe or is_pdf else (tokens, fmt),
@@ -171,7 +172,7 @@ class Pipeline:
             self._hold(stage, t0, pdf=is_pdf)
 
             self.store.update(
-                scan_id, status="Completed", stage_index=6, stage_started=time.time(),
+                scan_id, status="Completed", stage_index=5, stage_started=time.time(),
                 verdict=report["verdict"], score=report["score"], completed_at=now_iso(),
                 analysis_json=json.dumps(report.get("pdf_analysis")) if is_pdf else None,
             )

@@ -18,7 +18,7 @@ def test_exe_static_flow_and_pdf(client):
     r = client.post("/api/scans", files={"file": ("calc.exe", make_pe())})
     assert r.status_code == 201
     scan = r.json()
-    assert scan["id"].startswith("MA-") and len(scan["stages"]) == 7
+    assert scan["id"].startswith("MA-") and len(scan["stages"]) == 6
     done = wait_done(client, scan["id"])
     assert done["status"] == "Completed" and done["verdict"] == "Benign"
     rep = client.get(f"/api/scans/{scan['id']}/report").json()
@@ -55,10 +55,21 @@ def test_sequence_uses_model(client):
     assert client.get(f"/api/scans/{d['id']}/report.pdf").content.startswith(b"%PDF")
 
 
-def test_sequence_too_short_is_inconclusive(client):
+def test_short_sequence_is_scored(client):
     r = client.post("/api/scans/sequence", files={"file": ("c.txt", "NtClose\nNtOpenKey\nLdrLoadDll")})
     d = wait_done(client, r.json()["id"])
-    assert d["verdict"] == "Inconclusive"
+    prediction = client.get(f"/api/scans/{d['id']}/report").json()["prediction"]
+    assert prediction["input"]["api_calls_total"] == 3
+    assert prediction["malware_probability"] is not None
+
+
+def test_unknown_api_names_are_scored(client):
+    calls = "\n".join(f"UnknownApi{i}" for i in range(12))
+    r = client.post("/api/scans/sequence", files={"file": ("unknown.txt", calls)})
+    d = wait_done(client, r.json()["id"])
+    prediction = client.get(f"/api/scans/{d['id']}/report").json()["prediction"]
+    assert prediction["input"]["unknown_ratio"] == 1
+    assert prediction["malware_probability"] is not None
 
 
 def test_sequence_csv_row_and_bad_input(client):
@@ -104,4 +115,4 @@ def test_pipeline_takes_configured_time(client, monkeypatch):
             assert time.time() - t0 < 15
             time.sleep(0.1)
         assert 2.8 <= time.time() - t0 <= 6
-        assert {1, 2, 3, 4, 5, 6} <= seen
+        assert {1, 2, 3, 4, 5} <= seen

@@ -165,7 +165,7 @@ export default function Dashboard() {
             <Activity />
           </div>
           <h2>Ready for a closer look?</h2>
-          <p>Upload a Windows executable and follow each stage from validation to model result.</p>
+          <p>Run an executable in the isolated VM, or analyse a PDF or API-call sequence.</p>
           <Link to="/analyze">
             Start new analysis <ArrowRight size={18} />
           </Link>

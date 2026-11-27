@@ -106,7 +106,7 @@ def build_pdf(report: dict, dest: Path) -> Path:
                                       ("TOPPADDING", (0, 0), (-1, -1), 4),
                                       ("BOTTOMPADDING", (0, 0), (-1, -1), 4)]))]
 
-    # Model output (API-call file route only)
+    # Model output (API-call text and dynamic VMware routes)
     pred = report.get("prediction")
     if pred and pred.get("malware_probability") is not None:
         story.append(Paragraph("Classification detail", h2))
@@ -120,6 +120,15 @@ def build_pdf(report: dict, dest: Path) -> Path:
         inp = pred.get("input")
         if inp:
             mrows.append(["API calls analysed", f"{inp['api_calls_used']} of {inp['api_calls_total']}"])
+            mrows.append(["Maximum model input", inp.get("max_api_calls", "-")])
+            mrows.append(["Unknown API names", f"{inp.get('unknown_tokens', 0)} ({inp.get('unknown_ratio', 0):.1%})"])
+            unknown_examples = inp.get("unknown_examples") or []
+            if unknown_examples:
+                mrows.append(["Unknown API examples", ", ".join(unknown_examples)])
+        thresholds = pred.get("thresholds")
+        if thresholds:
+            mrows.append(["Malware threshold", f"{thresholds.get('malware_threshold', 0):.0%}"])
+            mrows.append(["Inconclusive band", f"± {thresholds.get('inconclusive_band', 0):.0%}"])
         story.append(Table([[Paragraph(f"<b>{_t(k)}</b>", cell), Paragraph(_t(v), cell)] for k, v in mrows],
                            colWidths=[52 * mm, 122 * mm],
                            style=TableStyle([("LINEBELOW", (0, 0), (-1, -1), 0.3, colors.HexColor("#D5E2E5")),
@@ -127,6 +136,8 @@ def build_pdf(report: dict, dest: Path) -> Path:
                                              ("BOTTOMPADDING", (0, 0), (-1, -1), 4)])))
         if fam and fam.get("note"):
             story += [Spacer(1, 4), Paragraph(f"<i>{_t(fam['note'])}</i>", body)]
+        if pred.get("reason"):
+            story += [Spacer(1, 4), Paragraph(_t(pred["reason"]), body)]
     elif pred and pred.get("reason"):
         story += [Paragraph("Classification detail", h2), Paragraph(_t(pred["reason"]), body)]
 

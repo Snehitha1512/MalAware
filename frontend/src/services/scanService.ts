@@ -54,7 +54,7 @@ const upload = (path: string, file: File) => {
 };
 
 export const scanService = {
-  /** Upload a Windows executable (.exe). */
+  /** Upload a statically analysed document. */
   create: (file: File) => upload("/api/scans", file),
   /** Upload a Windows executable for explicit VMware guest execution and Frida tracing. */
   createDynamic: (file: File) => upload("/api/scans/dynamic", file),

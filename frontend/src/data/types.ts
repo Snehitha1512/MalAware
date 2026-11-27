@@ -56,6 +56,11 @@ export type Prediction = {
     max_api_calls: number;
     unknown_tokens: number;
     unknown_ratio: number;
+    unknown_examples: string[];
+  };
+  thresholds: {
+    malware_threshold: number;
+    inconclusive_band: number;
   };
   family: null | {
     label: string;

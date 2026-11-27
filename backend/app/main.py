@@ -102,12 +102,12 @@ def _serialize(row: dict, *, detail: bool = False) -> dict:
 
     # Live API-call feed: reveal calls gradually during the extraction stage.
     extracted, preview = 0, []
-    if idx >= 4 and calls_path(s, row["id"]).exists():
+    if idx >= 3 and calls_path(s, row["id"]).exists():
         names = json.loads(calls_path(s, row["id"]).read_text(encoding="utf-8"))
-        if status == "Completed" or idx > 4 or secs[4] <= 0:
+        if status == "Completed" or idx > 3 or secs[3] <= 0:
             extracted = len(names)
         else:
-            frac = min(1.0, (time.time() - (row["stage_started"] or time.time())) / secs[4])
+            frac = min(1.0, (time.time() - (row["stage_started"] or time.time())) / secs[3])
             extracted = math.ceil(frac * len(names))
         preview = names[max(0, extracted - PREVIEW_CALLS): extracted]
     out["calls_extracted"] = extracted

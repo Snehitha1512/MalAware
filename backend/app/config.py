@@ -9,13 +9,11 @@ from dotenv import load_dotenv
 BASE_DIR = Path(__file__).resolve().parent.parent
 load_dotenv(BASE_DIR / ".env")
 
-# The seven stages the progress page shows (index = stage_index in the database).
-# (key, label, running-text, seconds). Default stage seconds total 107s (~1m 47s):
-# Sandbox behavioural execution is 60s (1 min); other stages are increased by 10s.
+# The six stages the progress page shows (index = stage_index in the database).
+# (key, label, running-text, seconds). Default stage seconds total 95.5s.
 STAGES = [
     ("received", "File received", "File stored safely", 0.0),
     ("validation", "Validation", "Checking file type and structure", 11.0),
-    ("preparation", "Sandbox preparation", "Preparing the isolated analysis environment", 11.5),
     ("execution", "Behavioural execution", "Observing behaviour in isolation", 60.0),
     ("extraction", "API-call extraction", "Capturing and ordering observed function calls", 12.5),
     ("report", "Report generation", "Building the analysis report and PDF", 12.0),
@@ -42,7 +40,7 @@ class Settings:
 
         # Total length of the progress page run. Stage seconds are scaled to fit.
         # Set to 0 in tests to run instantly.
-        self.pipeline_seconds = float(env("PIPELINE_SECONDS", "107"))
+        self.pipeline_seconds = float(env("PIPELINE_SECONDS", "95.5"))
 
         # Verdict reported for an uploaded .exe in static mode (the file is parsed,
         # never executed, and no model is run on it).
@@ -56,15 +54,13 @@ class Settings:
         self.powershell_executable = env("POWERSHELL_EXECUTABLE", "powershell.exe")
         self.vmrun_timeout_seconds = int(env("VMRUN_TIMEOUT_SECONDS", "240"))
 
-        # --- Model decision rules (text-file route) ------------------------
+        # --- Model decision rules ------------------------------------------
         # The notebook trains on the first 100 API calls (API_001..API_100), so
         # the backend also feeds at most 100 calls. Do not raise this: positions
         # 100-127 of the positional embedding were never trained.
         self.max_api_calls = 100
         self.malware_threshold = float(env("MALWARE_THRESHOLD", "0.5"))
         self.inconclusive_band = float(env("INCONCLUSIVE_BAND", "0.10"))
-        self.min_api_calls = int(env("MIN_API_CALLS", "10"))
-        self.max_unknown_ratio = float(env("MAX_UNKNOWN_RATIO", "0.5"))
 
         self.report_call_limit = int(env("REPORT_CALL_LIMIT", "2000"))
 

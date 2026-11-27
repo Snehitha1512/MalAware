@@ -179,36 +179,8 @@ class ModelService:
             "thresholds": {
                 "malware_threshold": settings.malware_threshold,
                 "inconclusive_band": settings.inconclusive_band,
-                "min_api_calls": settings.min_api_calls,
-                "max_unknown_ratio": settings.max_unknown_ratio,
             },
         }
-
-        # Refuse to score traces that cannot give a meaningful answer.
-        if total < settings.min_api_calls:
-            result.update(
-                verdict="Inconclusive",
-                malware_probability=None,
-                benign_probability=None,
-                family=None,
-                reason=(
-                    f"Only {total} API calls were captured (minimum {settings.min_api_calls}). "
-                    "The sample may not have executed properly in the sandbox."
-                ),
-            )
-            return result
-        if unknown_ratio > settings.max_unknown_ratio:
-            result.update(
-                verdict="Inconclusive",
-                malware_probability=None,
-                benign_probability=None,
-                family=None,
-                reason=(
-                    f"{unknown_ratio:.0%} of the captured API names are not in the model's training "
-                    "vocabulary, so this trace looks unlike the training data."
-                ),
-            )
-            return result
 
         with self._lock:
             b = self._probs(self.binary_model, encode_sequences([used], self.binary_vocab))[0]
