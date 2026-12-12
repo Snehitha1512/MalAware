@@ -166,6 +166,9 @@ class ModelService:
         unknown = sum(1 for t in used if t not in self.binary_vocab)
         unknown_ratio = (unknown / len(used)) if used else 1.0
         unknown_names = sorted({t for t in used if t not in self.binary_vocab})[:25]
+        input_is_reliable = (
+            total >= settings.min_api_calls and unknown_ratio < settings.max_unknown_ratio
+        )
 
         result: dict[str, Any] = {
             "input": {
@@ -179,6 +182,8 @@ class ModelService:
             "thresholds": {
                 "malware_threshold": settings.malware_threshold,
                 "inconclusive_band": settings.inconclusive_band,
+                "min_api_calls": settings.min_api_calls,
+                "max_unknown_ratio": settings.max_unknown_ratio,
             },
         }
 
@@ -188,7 +193,17 @@ class ModelService:
 
         lo = settings.malware_threshold - settings.inconclusive_band
         hi = settings.malware_threshold + settings.inconclusive_band
-        if p_mal >= hi:
+        if total < settings.min_api_calls:
+            verdict, reason = "Inconclusive", (
+                f"Only {total} API calls were captured (minimum {settings.min_api_calls}). "
+                "The sample may not have executed properly in the sandbox."
+            )
+        elif unknown_ratio >= settings.max_unknown_ratio:
+            verdict, reason = "Inconclusive", (
+                f"{unknown_ratio:.0%} of the captured API names are not in the model's training "
+                "vocabulary, so this trace looks unlike the training data."
+            )
+        elif p_mal >= hi:
             verdict, reason = "Malicious", None
         elif p_mal <= lo:
             verdict, reason = "Benign", None
@@ -227,8 +242,8 @@ class ModelService:
 
         result.update(
             verdict=verdict,
-            malware_probability=round(p_mal, 4),
-            benign_probability=round(p_benign, 4),
+            malware_probability=round(p_mal, 4) if input_is_reliable else None,
+            benign_probability=round(p_benign, 4) if input_is_reliable else None,
             family=family,
             reason=reason,
         )

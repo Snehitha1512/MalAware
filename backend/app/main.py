@@ -89,6 +89,16 @@ def _serialize(row: dict, *, detail: bool = False) -> dict:
             ("report", "Report generation", "Building the PDF analysis report", 0),
             ("completed", "Completed", "Report ready", 0),
         ]
+    elif row["source"] == "api_text":
+        # Text uploads are not executed.  Keep their timeline truthful and do
+        # not expose the VMware-only execution/extraction stages.
+        stage_rows = [
+            ("received", "File received", "File stored safely", 0),
+            ("validation", "Sequence validation", "Checking the file format and API-call list", 0),
+            ("classification", "Model classification", "Classifying the ordered API-call sequence", 0),
+            ("report", "Report generation", "Building the analysis report and PDF", 0),
+            ("completed", "Completed", "Report ready", 0),
+        ]
     for i, (key, label, running, _) in enumerate(stage_rows):
         if status == "Completed" or i < idx:
             state = "Completed"
@@ -97,7 +107,7 @@ def _serialize(row: dict, *, detail: bool = False) -> dict:
         else:
             state = "Waiting"
         stages.append({"key": key, "label": label, "detail": running, "state": state,
-                       "seconds": 0 if row["source"] == "pdf" else secs[i]})
+                       "seconds": 0 if row["source"] in ("pdf", "api_text") else secs[i]})
     out["stages"] = stages
 
     # Live API-call feed: reveal calls gradually during the extraction stage.
@@ -113,7 +123,7 @@ def _serialize(row: dict, *, detail: bool = False) -> dict:
     out["calls_extracted"] = extracted
     out["calls_preview"] = preview
     out["elapsed_s"] = round(time.time() - _epoch(row["created_at"]), 1) if status in ("Queued", "Running") else None
-    out["total_seconds"] = (0 if row["source"] == "pdf" else
+    out["total_seconds"] = (0 if row["source"] in ("pdf", "api_text") else
                             max(round(sum(secs), 1), s.vmrun_timeout_seconds)
                             if row["source"] == "dynamic_exe" else round(sum(secs), 1))
     return out

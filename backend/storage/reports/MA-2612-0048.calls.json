@@ -1,0 +1,1 @@
+["GetFileAttributesExW", "NtDeviceIoControlFile", "NtClose", "GetFileAttributesExW", "NtClose", "NtOpenKey"]

@@ -55,21 +55,25 @@ def test_sequence_uses_model(client):
     assert client.get(f"/api/scans/{d['id']}/report.pdf").content.startswith(b"%PDF")
 
 
-def test_short_sequence_is_scored(client):
+def test_short_sequence_is_inconclusive(client):
     r = client.post("/api/scans/sequence", files={"file": ("c.txt", "NtClose\nNtOpenKey\nLdrLoadDll")})
     d = wait_done(client, r.json()["id"])
     prediction = client.get(f"/api/scans/{d['id']}/report").json()["prediction"]
     assert prediction["input"]["api_calls_total"] == 3
-    assert prediction["malware_probability"] is not None
+    assert prediction["verdict"] == "Inconclusive"
+    assert prediction["malware_probability"] is None
+    assert "minimum 10" in prediction["reason"]
 
 
-def test_unknown_api_names_are_scored(client):
-    calls = "\n".join(f"UnknownApi{i}" for i in range(12))
+def test_unknown_api_names_are_inconclusive(client):
+    calls = "\n".join(["NtClose"] * 6 + [f"UnknownApi{i}" for i in range(6)])
     r = client.post("/api/scans/sequence", files={"file": ("unknown.txt", calls)})
     d = wait_done(client, r.json()["id"])
     prediction = client.get(f"/api/scans/{d['id']}/report").json()["prediction"]
-    assert prediction["input"]["unknown_ratio"] == 1
-    assert prediction["malware_probability"] is not None
+    assert prediction["input"]["unknown_ratio"] == 0.5
+    assert prediction["verdict"] == "Inconclusive"
+    assert prediction["malware_probability"] is None
+    assert "not in the model's training vocabulary" in prediction["reason"]
 
 
 def test_sequence_csv_row_and_bad_input(client):
@@ -98,7 +102,7 @@ def test_list_stats_and_404(client):
     assert client.get("/api/scans/../../etc/passwd").status_code == 404
 
 
-def test_pipeline_takes_configured_time(client, monkeypatch):
+def test_text_sequence_does_not_use_display_delays(client, monkeypatch):
     monkeypatch.setenv("PIPELINE_SECONDS", "3")
     from app.main import app
     from fastapi.testclient import TestClient
@@ -106,13 +110,14 @@ def test_pipeline_takes_configured_time(client, monkeypatch):
         t0 = time.time()
         r = c.post("/api/scans/sequence", files={"file": ("c.txt", "\n".join(SEQ))})
         sid = r.json()["id"]
-        seen = set()
         while True:
             d = c.get(f"/api/scans/{sid}").json()
-            seen.add(d["stage_index"])
             if d["status"] == "Completed":
                 break
             assert time.time() - t0 < 15
             time.sleep(0.1)
-        assert 2.8 <= time.time() - t0 <= 6
-        assert {1, 2, 3, 4, 5} <= seen
+        assert time.time() - t0 < 2.8
+        assert [s["label"] for s in d["stages"]] == [
+            "File received", "Sequence validation", "Model classification",
+            "Report generation", "Completed",
+        ]

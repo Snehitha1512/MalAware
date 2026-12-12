@@ -1,8 +1,7 @@
-"""Background worker that walks a scan through the six stages of the progress page.
+"""Background worker for scan processing.
 
-The whole run takes `PIPELINE_SECONDS` (default 95.5). Real work (PE parsing, model
-inference, PDF generation) happens inside the matching stage; each stage is then
-held until its time slot has elapsed so the progress page is readable.
+EXE scans retain a readable staged timeline. API-call text uploads follow a
+fast path: validate, classify, and generate their report without display delays.
 """
 from __future__ import annotations
 
@@ -124,6 +123,8 @@ class Pipeline:
             is_exe = row["source"] == "exe"
             is_dynamic = row["source"] == "dynamic_exe"
             is_pdf = row["source"] == "pdf"
+            is_api_text = row["source"] == "api_text"
+            text_prediction = None
 
             # 1. Validation (real: the PE is parsed / the text is parsed)
             stage = 1
@@ -134,7 +135,32 @@ class Pipeline:
                 pdf_info = extract_pdf(sample)
             else:
                 tokens, fmt = analysis.parse_api_file(sample.read_bytes())
-            self._hold(stage, t0, pdf=is_pdf)
+            self._hold(stage, t0, pdf=is_pdf or is_api_text)
+
+            # API-call text files already contain the observed sequence.  They
+            # do not need a VMware execution or an extraction step, and should
+            # not be delayed by the display-only timing used for EXE scans.
+            if is_api_text:
+                calls = [{"api": token, "dll": ""} for token in tokens]
+
+                stage = 2
+                self._enter(scan_id, stage)
+                text_prediction = self.model.predict(tokens, settings=self.s)
+
+                stage = 3
+                self._enter(scan_id, stage)
+                calls_path(self.s, scan_id).write_text(
+                    json.dumps([c["api"] for c in calls[: self.s.report_call_limit]]), encoding="utf-8"
+                )
+                report = self._build_report(row, calls, None, (tokens, fmt), None,
+                                            prediction=text_prediction)
+                report_path(self.s, scan_id).write_text(json.dumps(report), encoding="utf-8")
+                build_pdf(report, pdf_path(self.s, scan_id))
+                self.store.update(
+                    scan_id, status="Completed", stage_index=4, stage_started=time.time(),
+                    verdict=report["verdict"], score=report["score"], completed_at=now_iso(),
+                )
+                return
 
             # 2. Behavioural execution. Dynamic scans transfer to the guest and
             # capture Frida output here; other input modes simply retain the shared timeline.
@@ -187,7 +213,8 @@ class Pipeline:
 
     # ------------------------------------------------------------------- report
     def _build_report(self, row: dict, calls: list[dict], pe_info: dict | None,
-                      text: tuple[list[str], str] | None, pdf_info: dict | None = None) -> dict[str, Any]:
+                      text: tuple[list[str], str] | None, pdf_info: dict | None = None,
+                      prediction: dict[str, Any] | None = None) -> dict[str, Any]:
         s = self.s
         report: dict[str, Any] = {
             "id": row["id"], "file_name": row["file_name"], "source": row["source"],
@@ -234,7 +261,7 @@ class Pipeline:
             )
         else:
             tokens, fmt = text
-            pred = self.model.predict(tokens, settings=s)
+            pred = prediction or self.model.predict(tokens, settings=s)
             fam = pred.get("family")
             summary = {
                 "Malicious": "The ordered API-call sequence is classified as malicious"

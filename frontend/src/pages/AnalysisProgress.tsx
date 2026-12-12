@@ -36,7 +36,8 @@ export default function AnalysisProgress() {
                 ? "Report ready"
                 : scan?.source === "pdf" ? "Inspecting PDF structure"
                   : scan?.source === "dynamic_exe" ? "Tracing the VMware guest run"
-                  : "Following the behaviour trail"}
+                  : scan?.source === "api_text" ? "Classifying the API-call sequence"
+                    : "Following the behaviour trail"}
           </h1>
           <p>Stages update only when the backend confirms them.</p>
         </div>
@@ -87,7 +88,7 @@ export default function AnalysisProgress() {
               {!done && !failed && (
                 <span className="live-label">
                   <i />
-                  {scan.elapsedS !== null
+                  {scan.elapsedS !== null && scan.totalSeconds > 0
                     ? `Processing · ${Math.min(scan.elapsedS, scan.totalSeconds).toFixed(0)}s of ~${scan.totalSeconds.toFixed(0)}s`
                     : "Processing"}
                 </span>

@@ -61,6 +61,8 @@ class Settings:
         self.max_api_calls = 100
         self.malware_threshold = float(env("MALWARE_THRESHOLD", "0.5"))
         self.inconclusive_band = float(env("INCONCLUSIVE_BAND", "0.10"))
+        self.min_api_calls = int(env("MIN_API_CALLS", "10"))
+        self.max_unknown_ratio = float(env("MAX_UNKNOWN_RATIO", "0.5"))
 
         self.report_call_limit = int(env("REPORT_CALL_LIMIT", "2000"))
 
